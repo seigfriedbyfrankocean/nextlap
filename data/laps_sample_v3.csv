@@ -70333,3 +70333,936 @@ BEA,Haas F1 Team,2026,21,Las Vegas,SOFT,27,True,2,46,13.4,11.8,0.0,False,97.667,
 BEA,Haas F1 Team,2026,21,Las Vegas,SOFT,28,True,2,47,13.5,11.7,0.0,False,97.487,48,97.53
 BEA,Haas F1 Team,2026,21,Las Vegas,SOFT,29,True,2,48,13.4,11.7,0.0,False,97.53,49,99.24
 BEA,Haas F1 Team,2026,21,Las Vegas,SOFT,30,True,2,49,13.3,11.6,0.0,False,99.24,50,99.242
+NOR,McLaren,2026,22,Lusail,MEDIUM,2,True,1,2,28.9,25.0,0.0,False,89.212,3,88.865
+NOR,McLaren,2026,22,Lusail,MEDIUM,3,True,1,3,29.0,25.0,0.0,False,88.865,4,88.931
+NOR,McLaren,2026,22,Lusail,MEDIUM,4,True,1,4,29.3,25.0,0.0,False,88.931,5,88.991
+NOR,McLaren,2026,22,Lusail,MEDIUM,5,True,1,5,29.0,25.1,0.0,False,88.991,6,89.594
+NOR,McLaren,2026,22,Lusail,MEDIUM,6,True,1,6,29.1,25.1,0.0,False,89.594,7,89.726
+NOR,McLaren,2026,22,Lusail,MEDIUM,7,True,1,7,28.9,25.1,0.0,False,89.726,8,89.632
+NOR,McLaren,2026,22,Lusail,MEDIUM,8,True,1,8,29.3,25.2,0.0,False,89.632,9,89.707
+NOR,McLaren,2026,22,Lusail,MEDIUM,9,True,1,9,29.0,25.2,0.0,False,89.707,10,89.579
+NOR,McLaren,2026,22,Lusail,HARD,2,True,2,13,28.6,25.1,0.0,False,88.788,14,87.704
+NOR,McLaren,2026,22,Lusail,HARD,3,True,2,14,28.8,25.1,0.0,False,87.704,15,89.148
+NOR,McLaren,2026,22,Lusail,HARD,4,True,2,15,28.9,25.1,0.0,False,89.148,16,87.877
+NOR,McLaren,2026,22,Lusail,HARD,5,True,2,16,28.8,25.1,0.0,False,87.877,17,87.483
+NOR,McLaren,2026,22,Lusail,HARD,6,True,2,17,28.9,25.1,0.0,False,87.483,18,87.608
+NOR,McLaren,2026,22,Lusail,HARD,7,True,2,18,28.8,25.2,0.0,False,87.608,19,87.753
+NOR,McLaren,2026,22,Lusail,HARD,8,True,2,19,28.8,25.1,0.0,False,87.753,20,87.806
+NOR,McLaren,2026,22,Lusail,HARD,9,True,2,20,28.6,25.1,0.0,False,87.806,21,87.808
+NOR,McLaren,2026,22,Lusail,HARD,10,True,2,21,29.0,25.1,0.0,False,87.808,22,88.077
+NOR,McLaren,2026,22,Lusail,HARD,11,True,2,22,28.8,25.1,0.0,False,88.077,23,88.229
+NOR,McLaren,2026,22,Lusail,HARD,12,True,2,23,28.8,25.1,0.0,False,88.229,24,88.552
+NOR,McLaren,2026,22,Lusail,HARD,13,True,2,24,28.7,25.2,0.0,False,88.552,25,88.731
+NOR,McLaren,2026,22,Lusail,HARD,14,True,2,25,28.8,25.1,0.0,False,88.731,26,88.854
+NOR,McLaren,2026,22,Lusail,HARD,15,True,2,26,28.6,25.2,0.0,False,88.854,27,88.468
+NOR,McLaren,2026,22,Lusail,HARD,16,True,2,27,28.6,25.2,0.0,False,88.468,28,88.649
+NOR,McLaren,2026,22,Lusail,HARD,17,True,2,28,28.9,25.1,0.0,False,88.649,29,88.423
+NOR,McLaren,2026,22,Lusail,HARD,18,True,2,29,28.7,25.1,0.0,False,88.423,30,88.395
+NOR,McLaren,2026,22,Lusail,HARD,19,True,2,30,28.5,25.1,0.0,False,88.395,31,88.311
+NOR,McLaren,2026,22,Lusail,HARD,20,True,2,31,28.6,25.1,0.0,False,88.311,32,87.671
+NOR,McLaren,2026,22,Lusail,HARD,21,True,2,32,28.6,25.1,0.0,False,87.671,33,87.617
+NOR,McLaren,2026,22,Lusail,HARD,22,True,2,33,28.5,25.1,0.0,False,87.617,34,87.552
+NOR,McLaren,2026,22,Lusail,HARD,23,True,2,34,28.5,25.1,0.0,False,87.552,35,87.476
+NOR,McLaren,2026,22,Lusail,HARD,24,True,2,35,28.6,25.1,0.0,False,87.476,36,87.488
+NOR,McLaren,2026,22,Lusail,HARD,25,True,2,36,28.5,25.1,0.0,False,87.488,37,87.728
+NOR,McLaren,2026,22,Lusail,MEDIUM,2,True,3,40,28.4,25.0,0.0,False,86.362,41,86.171
+NOR,McLaren,2026,22,Lusail,MEDIUM,3,True,3,41,28.4,25.0,0.0,False,86.171,42,86.241
+NOR,McLaren,2026,22,Lusail,MEDIUM,4,True,3,42,28.3,25.0,0.0,False,86.241,43,86.565
+NOR,McLaren,2026,22,Lusail,MEDIUM,5,True,3,43,28.5,25.0,0.0,False,86.565,44,86.598
+NOR,McLaren,2026,22,Lusail,MEDIUM,6,True,3,44,28.5,25.0,0.0,False,86.598,45,87.533
+NOR,McLaren,2026,22,Lusail,MEDIUM,7,True,3,45,28.4,25.0,0.0,False,87.533,46,87.624
+NOR,McLaren,2026,22,Lusail,MEDIUM,8,True,3,46,28.5,25.1,0.0,False,87.624,47,87.593
+NOR,McLaren,2026,22,Lusail,MEDIUM,9,True,3,47,0.0,25.1,0.0,False,87.593,48,87.183
+NOR,McLaren,2026,22,Lusail,MEDIUM,10,True,3,48,28.3,25.1,0.0,False,87.183,49,87.348
+NOR,McLaren,2026,22,Lusail,MEDIUM,11,True,3,49,28.4,25.1,0.0,False,87.348,50,86.986
+NOR,McLaren,2026,22,Lusail,MEDIUM,12,True,3,50,28.3,25.1,0.0,False,86.986,51,87.453
+NOR,McLaren,2026,22,Lusail,MEDIUM,13,True,3,51,28.2,25.1,0.0,False,87.453,52,87.129
+NOR,McLaren,2026,22,Lusail,MEDIUM,14,True,3,52,28.2,25.1,0.0,False,87.129,53,87.261
+NOR,McLaren,2026,22,Lusail,MEDIUM,15,True,3,53,28.4,25.0,0.0,False,87.261,54,86.805
+NOR,McLaren,2026,22,Lusail,MEDIUM,16,True,3,54,28.4,25.0,0.0,False,86.805,55,86.882
+NOR,McLaren,2026,22,Lusail,MEDIUM,17,True,3,55,28.3,24.9,0.0,False,86.882,56,86.774
+NOR,McLaren,2026,22,Lusail,MEDIUM,18,True,3,56,28.1,24.8,0.0,False,86.774,57,86.737
+VER,Red Bull Racing,2026,22,Lusail,MEDIUM,2,True,1,2,28.9,25.0,0.0,False,89.371,3,88.553
+VER,Red Bull Racing,2026,22,Lusail,MEDIUM,3,True,1,3,29.0,25.0,0.0,False,88.553,4,88.974
+VER,Red Bull Racing,2026,22,Lusail,MEDIUM,4,True,1,4,29.3,25.0,0.0,False,88.974,5,89.14
+VER,Red Bull Racing,2026,22,Lusail,MEDIUM,5,True,1,5,29.0,25.1,0.0,False,89.14,6,89.099
+VER,Red Bull Racing,2026,22,Lusail,MEDIUM,6,True,1,6,29.1,25.1,0.0,False,89.099,7,88.766
+VER,Red Bull Racing,2026,22,Lusail,MEDIUM,7,True,1,7,28.9,25.1,0.0,False,88.766,8,88.898
+VER,Red Bull Racing,2026,22,Lusail,MEDIUM,8,True,1,8,29.3,25.2,0.0,False,88.898,9,88.928
+VER,Red Bull Racing,2026,22,Lusail,MEDIUM,9,True,1,9,29.0,25.2,0.0,False,88.928,10,88.825
+VER,Red Bull Racing,2026,22,Lusail,HARD,2,True,2,13,28.6,25.1,0.0,False,87.997,14,88.337
+VER,Red Bull Racing,2026,22,Lusail,HARD,3,True,2,14,28.8,25.1,0.0,False,88.337,15,87.666
+VER,Red Bull Racing,2026,22,Lusail,HARD,4,True,2,15,28.9,25.1,0.0,False,87.666,16,87.988
+VER,Red Bull Racing,2026,22,Lusail,HARD,5,True,2,16,28.8,25.1,0.0,False,87.988,17,87.967
+VER,Red Bull Racing,2026,22,Lusail,HARD,6,True,2,17,28.9,25.1,0.0,False,87.967,18,88.157
+VER,Red Bull Racing,2026,22,Lusail,HARD,7,True,2,18,28.8,25.2,0.0,False,88.157,19,88.363
+VER,Red Bull Racing,2026,22,Lusail,HARD,8,True,2,19,28.8,25.1,0.0,False,88.363,20,88.677
+VER,Red Bull Racing,2026,22,Lusail,HARD,9,True,2,20,28.6,25.1,0.0,False,88.677,21,88.61
+VER,Red Bull Racing,2026,22,Lusail,HARD,10,True,2,21,29.0,25.1,0.0,False,88.61,22,88.851
+VER,Red Bull Racing,2026,22,Lusail,HARD,11,True,2,22,28.8,25.1,0.0,False,88.851,23,88.995
+VER,Red Bull Racing,2026,22,Lusail,HARD,12,True,2,23,28.8,25.1,0.0,False,88.995,24,88.985
+VER,Red Bull Racing,2026,22,Lusail,HARD,13,True,2,24,28.7,25.2,0.0,False,88.985,25,88.909
+VER,Red Bull Racing,2026,22,Lusail,HARD,14,True,2,25,28.8,25.1,0.0,False,88.909,26,88.995
+VER,Red Bull Racing,2026,22,Lusail,HARD,15,True,2,26,28.6,25.2,0.0,False,88.995,27,88.571
+VER,Red Bull Racing,2026,22,Lusail,HARD,16,True,2,27,28.7,25.2,0.0,False,88.571,28,88.505
+VER,Red Bull Racing,2026,22,Lusail,HARD,17,True,2,28,28.9,25.1,0.0,False,88.505,29,88.373
+VER,Red Bull Racing,2026,22,Lusail,HARD,18,True,2,29,28.7,25.1,0.0,False,88.373,30,88.423
+VER,Red Bull Racing,2026,22,Lusail,HARD,2,True,3,33,28.6,25.1,0.0,False,86.503,34,86.845
+VER,Red Bull Racing,2026,22,Lusail,HARD,3,True,3,34,28.5,25.1,0.0,False,86.845,35,87.158
+VER,Red Bull Racing,2026,22,Lusail,HARD,4,True,3,35,28.5,25.1,0.0,False,87.158,36,87.213
+VER,Red Bull Racing,2026,22,Lusail,HARD,5,True,3,36,28.5,25.1,0.0,False,87.213,37,87.214
+VER,Red Bull Racing,2026,22,Lusail,HARD,6,True,3,37,28.5,25.1,0.0,False,87.214,38,87.369
+VER,Red Bull Racing,2026,22,Lusail,HARD,7,True,3,38,28.5,25.0,0.0,False,87.369,39,87.418
+VER,Red Bull Racing,2026,22,Lusail,HARD,8,True,3,39,28.3,25.0,0.0,False,87.418,40,87.138
+VER,Red Bull Racing,2026,22,Lusail,HARD,9,True,3,40,28.4,25.0,0.0,False,87.138,41,86.87
+VER,Red Bull Racing,2026,22,Lusail,HARD,10,True,3,41,28.4,25.0,0.0,False,86.87,42,87.09
+VER,Red Bull Racing,2026,22,Lusail,HARD,11,True,3,42,28.3,25.0,0.0,False,87.09,43,87.362
+VER,Red Bull Racing,2026,22,Lusail,HARD,12,True,3,43,28.5,25.0,0.0,False,87.362,44,86.992
+VER,Red Bull Racing,2026,22,Lusail,HARD,13,True,3,44,28.5,25.0,0.0,False,86.992,45,87.233
+VER,Red Bull Racing,2026,22,Lusail,HARD,14,True,3,45,28.4,25.0,0.0,False,87.233,46,87.304
+VER,Red Bull Racing,2026,22,Lusail,HARD,15,True,3,46,28.5,25.1,0.0,False,87.304,47,87.23
+VER,Red Bull Racing,2026,22,Lusail,HARD,16,True,3,47,0.0,25.1,0.0,False,87.23,48,86.963
+VER,Red Bull Racing,2026,22,Lusail,HARD,17,True,3,48,28.3,25.1,0.0,False,86.963,49,87.109
+VER,Red Bull Racing,2026,22,Lusail,HARD,18,True,3,49,28.4,25.1,0.0,False,87.109,50,87.082
+VER,Red Bull Racing,2026,22,Lusail,HARD,19,True,3,50,28.3,25.1,0.0,False,87.082,51,86.588
+VER,Red Bull Racing,2026,22,Lusail,HARD,20,True,3,51,28.2,25.1,0.0,False,86.588,52,86.852
+VER,Red Bull Racing,2026,22,Lusail,HARD,21,True,3,52,28.2,25.1,0.0,False,86.852,53,86.738
+VER,Red Bull Racing,2026,22,Lusail,HARD,22,True,3,53,28.4,25.0,0.0,False,86.738,54,86.522
+VER,Red Bull Racing,2026,22,Lusail,HARD,23,True,3,54,28.4,25.0,0.0,False,86.522,55,86.54
+VER,Red Bull Racing,2026,22,Lusail,HARD,24,True,3,55,28.3,24.9,0.0,False,86.54,56,86.604
+VER,Red Bull Racing,2026,22,Lusail,HARD,25,True,3,56,28.1,24.8,0.0,False,86.604,57,86.142
+BOR,Audi,2026,22,Lusail,MEDIUM,2,True,1,2,28.9,25.0,0.0,False,90.889,3,90.363
+BOR,Audi,2026,22,Lusail,MEDIUM,3,True,1,3,29.1,25.0,0.0,False,90.363,4,90.024
+BOR,Audi,2026,22,Lusail,MEDIUM,4,True,1,4,29.3,25.0,0.0,False,90.024,5,90.35
+BOR,Audi,2026,22,Lusail,MEDIUM,5,True,1,5,29.2,25.1,0.0,False,90.35,6,90.422
+BOR,Audi,2026,22,Lusail,MEDIUM,6,True,1,6,29.1,25.1,0.0,False,90.422,7,90.345
+BOR,Audi,2026,22,Lusail,MEDIUM,7,True,1,7,29.0,25.1,0.0,False,90.345,8,90.557
+BOR,Audi,2026,22,Lusail,HARD,3,True,2,12,28.7,25.1,0.0,False,89.876,13,90.041
+BOR,Audi,2026,22,Lusail,HARD,4,True,2,13,28.6,25.1,0.0,False,90.041,14,89.927
+BOR,Audi,2026,22,Lusail,HARD,5,True,2,14,28.9,25.1,0.0,False,89.927,15,89.744
+BOR,Audi,2026,22,Lusail,HARD,6,True,2,15,28.9,25.1,0.0,False,89.744,16,90.457
+BOR,Audi,2026,22,Lusail,HARD,7,True,2,16,28.8,25.1,0.0,False,90.457,17,89.578
+BOR,Audi,2026,22,Lusail,HARD,8,True,2,17,28.9,25.1,0.0,False,89.578,18,89.408
+BOR,Audi,2026,22,Lusail,HARD,9,True,2,18,28.9,25.1,0.0,False,89.408,19,89.72
+BOR,Audi,2026,22,Lusail,HARD,10,True,2,19,28.8,25.1,0.0,False,89.72,20,89.486
+BOR,Audi,2026,22,Lusail,HARD,11,True,2,20,28.8,25.1,0.0,False,89.486,21,89.562
+BOR,Audi,2026,22,Lusail,HARD,14,True,2,23,28.8,25.1,0.0,False,89.441,24,89.622
+BOR,Audi,2026,22,Lusail,HARD,15,True,2,24,28.9,25.2,0.0,False,89.622,25,89.599
+BOR,Audi,2026,22,Lusail,HARD,16,True,2,25,28.8,25.1,0.0,False,89.599,26,89.294
+BOR,Audi,2026,22,Lusail,HARD,17,True,2,26,28.7,25.2,0.0,False,89.294,27,89.428
+BOR,Audi,2026,22,Lusail,HARD,18,True,2,27,28.6,25.2,0.0,False,89.428,28,89.338
+BOR,Audi,2026,22,Lusail,HARD,19,True,2,28,28.7,25.1,0.0,False,89.338,29,89.337
+BOR,Audi,2026,22,Lusail,MEDIUM,2,True,3,32,28.5,25.1,0.0,False,89.019,33,88.957
+BOR,Audi,2026,22,Lusail,MEDIUM,3,True,3,33,28.5,25.1,0.0,False,88.957,34,88.711
+BOR,Audi,2026,22,Lusail,MEDIUM,4,True,3,34,28.6,25.1,0.0,False,88.711,35,88.193
+BOR,Audi,2026,22,Lusail,MEDIUM,5,True,3,35,28.5,25.1,0.0,False,88.193,36,88.203
+BOR,Audi,2026,22,Lusail,MEDIUM,6,True,3,36,28.7,25.1,0.0,False,88.203,37,88.349
+BOR,Audi,2026,22,Lusail,MEDIUM,7,True,3,37,28.5,25.1,0.0,False,88.349,38,88.453
+BOR,Audi,2026,22,Lusail,MEDIUM,8,True,3,38,28.3,25.0,0.0,False,88.453,39,88.683
+BOR,Audi,2026,22,Lusail,MEDIUM,9,True,3,39,28.5,25.0,0.0,False,88.683,40,88.629
+BOR,Audi,2026,22,Lusail,MEDIUM,10,True,3,40,28.4,25.0,0.0,False,88.629,41,88.494
+BOR,Audi,2026,22,Lusail,MEDIUM,11,True,3,41,28.5,25.0,0.0,False,88.494,42,88.391
+BOR,Audi,2026,22,Lusail,MEDIUM,12,True,3,42,28.5,25.0,0.0,False,88.391,43,89.941
+BOR,Audi,2026,22,Lusail,MEDIUM,13,True,3,43,28.3,25.0,0.0,False,89.941,44,88.629
+BOR,Audi,2026,22,Lusail,MEDIUM,14,True,3,44,28.4,25.0,0.0,False,88.629,45,88.253
+BOR,Audi,2026,22,Lusail,MEDIUM,15,True,3,45,28.3,25.1,0.0,False,88.253,46,88.691
+BOR,Audi,2026,22,Lusail,MEDIUM,16,True,3,46,0.0,25.1,0.0,False,88.691,47,88.383
+BOR,Audi,2026,22,Lusail,MEDIUM,17,True,3,47,28.4,25.1,0.0,False,88.383,48,88.19
+BOR,Audi,2026,22,Lusail,MEDIUM,18,True,3,48,28.4,25.1,0.0,False,88.19,49,87.928
+BOR,Audi,2026,22,Lusail,MEDIUM,19,True,3,49,28.3,25.1,0.0,False,87.928,50,88.159
+BOR,Audi,2026,22,Lusail,MEDIUM,20,True,3,50,28.2,25.1,0.0,False,88.159,51,87.971
+BOR,Audi,2026,22,Lusail,MEDIUM,21,True,3,51,28.2,25.1,0.0,False,87.971,52,87.962
+BOR,Audi,2026,22,Lusail,MEDIUM,22,True,3,52,28.4,25.0,0.0,False,87.962,53,88.061
+BOR,Audi,2026,22,Lusail,MEDIUM,23,True,3,53,28.4,25.0,0.0,False,88.061,54,88.142
+BOR,Audi,2026,22,Lusail,MEDIUM,24,True,3,54,28.3,24.9,0.0,False,88.142,55,88.156
+BOR,Audi,2026,22,Lusail,MEDIUM,25,True,3,55,28.1,24.8,0.0,False,88.156,56,88.483
+HAD,Red Bull Racing,2026,22,Lusail,MEDIUM,2,True,1,2,28.9,25.0,0.0,False,89.165,3,88.634
+HAD,Red Bull Racing,2026,22,Lusail,MEDIUM,3,True,1,3,29.0,25.0,0.0,False,88.634,4,88.982
+HAD,Red Bull Racing,2026,22,Lusail,MEDIUM,4,True,1,4,29.3,25.0,0.0,False,88.982,5,89.135
+HAD,Red Bull Racing,2026,22,Lusail,MEDIUM,5,True,1,5,29.0,25.1,0.0,False,89.135,6,90.651
+HAD,Red Bull Racing,2026,22,Lusail,MEDIUM,6,True,1,6,29.1,25.1,0.0,False,90.651,7,89.684
+HAD,Red Bull Racing,2026,22,Lusail,MEDIUM,7,True,1,7,28.9,25.1,0.0,False,89.684,8,89.595
+HAD,Red Bull Racing,2026,22,Lusail,MEDIUM,8,True,1,8,29.3,25.2,0.0,False,89.595,9,89.615
+HAD,Red Bull Racing,2026,22,Lusail,MEDIUM,9,True,1,9,29.0,25.2,0.0,False,89.615,10,89.748
+HAD,Red Bull Racing,2026,22,Lusail,HARD,2,True,2,13,28.6,25.1,0.0,False,87.207,14,88.92
+HAD,Red Bull Racing,2026,22,Lusail,HARD,3,True,2,14,28.9,25.1,0.0,False,88.92,15,87.835
+HAD,Red Bull Racing,2026,22,Lusail,HARD,4,True,2,15,28.9,25.1,0.0,False,87.835,16,89.662
+HAD,Red Bull Racing,2026,22,Lusail,HARD,5,True,2,16,28.8,25.1,0.0,False,89.662,17,88.118
+HAD,Red Bull Racing,2026,22,Lusail,HARD,6,True,2,17,28.9,25.1,0.0,False,88.118,18,87.954
+HAD,Red Bull Racing,2026,22,Lusail,HARD,7,True,2,18,28.9,25.1,0.0,False,87.954,19,88.157
+HAD,Red Bull Racing,2026,22,Lusail,HARD,8,True,2,19,28.8,25.1,0.0,False,88.157,20,88.253
+HAD,Red Bull Racing,2026,22,Lusail,HARD,9,True,2,20,28.6,25.1,0.0,False,88.253,21,88.808
+HAD,Red Bull Racing,2026,22,Lusail,HARD,12,True,2,23,28.8,25.1,0.0,False,88.787,24,88.765
+HAD,Red Bull Racing,2026,22,Lusail,HARD,13,True,2,24,28.7,25.2,0.0,False,88.765,25,88.918
+HAD,Red Bull Racing,2026,22,Lusail,HARD,14,True,2,25,28.8,25.1,0.0,False,88.918,26,89.201
+HAD,Red Bull Racing,2026,22,Lusail,HARD,15,True,2,26,28.6,25.2,0.0,False,89.201,27,89.44
+HAD,Red Bull Racing,2026,22,Lusail,HARD,16,True,2,27,28.6,25.2,0.0,False,89.44,28,88.328
+HAD,Red Bull Racing,2026,22,Lusail,HARD,17,True,2,28,28.9,25.1,0.0,False,88.328,29,88.084
+HAD,Red Bull Racing,2026,22,Lusail,HARD,18,True,2,29,28.5,25.1,0.0,False,88.084,30,88.037
+HAD,Red Bull Racing,2026,22,Lusail,HARD,2,True,3,33,28.6,25.1,0.0,False,87.468,34,86.623
+HAD,Red Bull Racing,2026,22,Lusail,HARD,3,True,3,34,28.6,25.1,0.0,False,86.623,35,86.932
+HAD,Red Bull Racing,2026,22,Lusail,HARD,4,True,3,35,28.5,25.1,0.0,False,86.932,36,86.92
+HAD,Red Bull Racing,2026,22,Lusail,HARD,5,True,3,36,28.7,25.1,0.0,False,86.92,37,87.107
+HAD,Red Bull Racing,2026,22,Lusail,HARD,6,True,3,37,28.5,25.1,0.0,False,87.107,38,87.666
+HAD,Red Bull Racing,2026,22,Lusail,HARD,7,True,3,38,28.5,25.0,0.0,False,87.666,39,86.887
+HAD,Red Bull Racing,2026,22,Lusail,HARD,8,True,3,39,28.5,25.0,0.0,False,86.887,40,86.989
+HAD,Red Bull Racing,2026,22,Lusail,HARD,9,True,3,40,28.4,25.0,0.0,False,86.989,41,87.292
+HAD,Red Bull Racing,2026,22,Lusail,HARD,10,True,3,41,28.5,25.0,0.0,False,87.292,42,86.969
+HAD,Red Bull Racing,2026,22,Lusail,HARD,11,True,3,42,28.3,25.0,0.0,False,86.969,43,87.197
+HAD,Red Bull Racing,2026,22,Lusail,HARD,12,True,3,43,28.3,25.0,0.0,False,87.197,44,87.239
+HAD,Red Bull Racing,2026,22,Lusail,HARD,13,True,3,44,28.5,25.0,0.0,False,87.239,45,86.972
+HAD,Red Bull Racing,2026,22,Lusail,HARD,14,True,3,45,28.3,25.1,0.0,False,86.972,46,87.099
+HAD,Red Bull Racing,2026,22,Lusail,HARD,15,True,3,46,28.5,25.1,0.0,False,87.099,47,87.225
+HAD,Red Bull Racing,2026,22,Lusail,HARD,16,True,3,47,0.0,25.1,0.0,False,87.225,48,87.396
+HAD,Red Bull Racing,2026,22,Lusail,HARD,17,True,3,48,28.3,25.1,0.0,False,87.396,49,87.141
+HAD,Red Bull Racing,2026,22,Lusail,HARD,18,True,3,49,28.4,25.1,0.0,False,87.141,50,86.803
+HAD,Red Bull Racing,2026,22,Lusail,HARD,19,True,3,50,28.3,25.1,0.0,False,86.803,51,86.615
+HAD,Red Bull Racing,2026,22,Lusail,HARD,20,True,3,51,28.2,25.1,0.0,False,86.615,52,86.673
+HAD,Red Bull Racing,2026,22,Lusail,HARD,21,True,3,52,28.4,25.0,0.0,False,86.673,53,86.406
+HAD,Red Bull Racing,2026,22,Lusail,HARD,22,True,3,53,28.4,25.0,0.0,False,86.406,54,86.734
+HAD,Red Bull Racing,2026,22,Lusail,HARD,23,True,3,54,28.3,24.9,0.0,False,86.734,55,86.459
+HAD,Red Bull Racing,2026,22,Lusail,HARD,24,True,3,55,28.3,24.9,0.0,False,86.459,56,86.686
+HAD,Red Bull Racing,2026,22,Lusail,HARD,25,True,3,56,28.3,24.7,0.0,False,86.686,57,86.602
+GAS,Alpine,2026,22,Lusail,MEDIUM,2,True,1,2,28.9,25.0,0.0,False,92.268,3,90.639
+GAS,Alpine,2026,22,Lusail,MEDIUM,3,True,1,3,29.1,25.0,0.0,False,90.639,4,90.457
+GAS,Alpine,2026,22,Lusail,MEDIUM,4,True,1,4,29.3,25.0,0.0,False,90.457,5,90.643
+GAS,Alpine,2026,22,Lusail,MEDIUM,5,True,1,5,29.2,25.1,0.0,False,90.643,6,91.087
+GAS,Alpine,2026,22,Lusail,MEDIUM,6,True,1,6,29.1,25.1,0.0,False,91.087,7,90.937
+GAS,Alpine,2026,22,Lusail,MEDIUM,7,True,1,7,29.0,25.1,0.0,False,90.937,8,91.004
+GAS,Alpine,2026,22,Lusail,MEDIUM,8,True,1,8,29.3,25.2,0.0,False,91.004,9,90.782
+GAS,Alpine,2026,22,Lusail,MEDIUM,9,True,1,9,29.0,25.2,0.0,False,90.782,10,90.819
+GAS,Alpine,2026,22,Lusail,MEDIUM,12,True,1,12,28.8,25.1,0.0,False,90.81,13,90.757
+GAS,Alpine,2026,22,Lusail,HARD,2,True,2,16,28.8,25.1,0.0,False,91.367,17,89.921
+GAS,Alpine,2026,22,Lusail,HARD,3,True,2,17,28.9,25.1,0.0,False,89.921,18,89.303
+GAS,Alpine,2026,22,Lusail,HARD,4,True,2,18,28.9,25.1,0.0,False,89.303,19,89.377
+GAS,Alpine,2026,22,Lusail,HARD,5,True,2,19,28.8,25.1,0.0,False,89.377,20,89.733
+GAS,Alpine,2026,22,Lusail,HARD,6,True,2,20,28.8,25.1,0.0,False,89.733,21,89.606
+GAS,Alpine,2026,22,Lusail,HARD,7,True,2,21,29.0,25.1,0.0,False,89.606,22,89.497
+GAS,Alpine,2026,22,Lusail,HARD,8,True,2,22,28.8,25.1,0.0,False,89.497,23,89.425
+GAS,Alpine,2026,22,Lusail,HARD,9,True,2,23,28.8,25.1,0.0,False,89.425,24,89.573
+GAS,Alpine,2026,22,Lusail,HARD,10,True,2,24,28.9,25.2,0.0,False,89.573,25,89.807
+GAS,Alpine,2026,22,Lusail,HARD,11,True,2,25,28.8,25.1,0.0,False,89.807,26,90.21
+GAS,Alpine,2026,22,Lusail,HARD,12,True,2,26,28.7,25.2,0.0,False,90.21,27,89.689
+GAS,Alpine,2026,22,Lusail,HARD,13,True,2,27,28.6,25.2,0.0,False,89.689,28,90.47
+GAS,Alpine,2026,22,Lusail,HARD,14,True,2,28,28.7,25.1,0.0,False,90.47,29,90.483
+GAS,Alpine,2026,22,Lusail,HARD,15,True,2,29,28.5,25.1,0.0,False,90.483,30,89.402
+GAS,Alpine,2026,22,Lusail,HARD,16,True,2,30,28.6,25.1,0.0,False,89.402,31,89.281
+GAS,Alpine,2026,22,Lusail,HARD,17,True,2,31,28.7,25.1,0.0,False,89.281,32,89.489
+GAS,Alpine,2026,22,Lusail,HARD,18,True,2,32,28.5,25.1,0.0,False,89.489,33,89.266
+GAS,Alpine,2026,22,Lusail,HARD,19,True,2,33,28.6,25.1,0.0,False,89.266,34,89.25
+GAS,Alpine,2026,22,Lusail,HARD,20,True,2,34,28.6,25.1,0.0,False,89.25,35,89.365
+GAS,Alpine,2026,22,Lusail,HARD,21,True,2,35,28.5,25.1,0.0,False,89.365,36,89.397
+GAS,Alpine,2026,22,Lusail,HARD,22,True,2,36,28.7,25.1,0.0,False,89.397,37,88.711
+GAS,Alpine,2026,22,Lusail,HARD,23,True,2,37,28.5,25.1,0.0,False,88.711,38,88.522
+GAS,Alpine,2026,22,Lusail,HARD,24,True,2,38,28.3,25.0,0.0,False,88.522,39,88.71
+GAS,Alpine,2026,22,Lusail,HARD,25,True,2,39,28.5,25.0,0.0,False,88.71,40,88.514
+GAS,Alpine,2026,22,Lusail,HARD,2,True,3,43,28.5,25.0,0.0,False,87.292,44,87.301
+GAS,Alpine,2026,22,Lusail,HARD,3,True,3,44,28.4,25.0,0.0,False,87.301,45,87.573
+GAS,Alpine,2026,22,Lusail,HARD,4,True,3,45,28.5,25.1,0.0,False,87.573,46,87.749
+GAS,Alpine,2026,22,Lusail,HARD,5,True,3,46,0.0,25.1,0.0,False,87.749,47,88.126
+GAS,Alpine,2026,22,Lusail,HARD,6,True,3,47,28.4,25.1,0.0,False,88.126,48,87.546
+GAS,Alpine,2026,22,Lusail,HARD,7,True,3,48,28.4,25.1,0.0,False,87.546,49,88.45
+GAS,Alpine,2026,22,Lusail,HARD,8,True,3,49,28.3,25.1,0.0,False,88.45,50,90.14
+GAS,Alpine,2026,22,Lusail,HARD,9,True,3,50,28.2,25.1,0.0,False,90.14,51,88.307
+GAS,Alpine,2026,22,Lusail,HARD,10,True,3,51,28.2,25.1,0.0,False,88.307,52,87.835
+GAS,Alpine,2026,22,Lusail,HARD,11,True,3,52,28.4,25.0,0.0,False,87.835,53,88.127
+GAS,Alpine,2026,22,Lusail,HARD,12,True,3,53,28.4,25.0,0.0,False,88.127,54,87.823
+GAS,Alpine,2026,22,Lusail,HARD,13,True,3,54,28.3,24.9,0.0,False,87.823,55,88.391
+GAS,Alpine,2026,22,Lusail,HARD,14,True,3,55,28.1,24.8,0.0,False,88.391,56,87.489
+PER,Cadillac,2026,22,Lusail,HARD,2,True,1,2,28.9,25.0,0.0,False,92.332,3,92.571
+PER,Cadillac,2026,22,Lusail,HARD,3,True,1,3,29.1,25.0,0.0,False,92.571,4,92.025
+PER,Cadillac,2026,22,Lusail,HARD,4,True,1,4,29.3,25.0,0.0,False,92.025,5,91.945
+PER,Cadillac,2026,22,Lusail,HARD,5,True,1,5,29.2,25.1,0.0,False,91.945,6,92.229
+PER,Cadillac,2026,22,Lusail,HARD,6,True,1,6,29.1,25.1,0.0,False,92.229,7,92.514
+PER,Cadillac,2026,22,Lusail,HARD,7,True,1,7,29.0,25.1,0.0,False,92.514,8,92.24
+PER,Cadillac,2026,22,Lusail,HARD,8,True,1,8,29.3,25.2,0.0,False,92.24,9,92.232
+PER,Cadillac,2026,22,Lusail,HARD,9,True,1,9,29.0,25.2,0.0,False,92.232,10,92.47
+PER,Cadillac,2026,22,Lusail,HARD,12,True,1,12,28.7,25.1,0.0,False,93.161,13,92.662
+PER,Cadillac,2026,22,Lusail,HARD,13,True,1,13,28.6,25.1,0.0,False,92.662,14,93.993
+PER,Cadillac,2026,22,Lusail,HARD,14,True,1,14,28.9,25.1,0.0,False,93.993,15,92.929
+PER,Cadillac,2026,22,Lusail,HARD,15,True,1,15,28.9,25.1,0.0,False,92.929,16,92.374
+PER,Cadillac,2026,22,Lusail,HARD,16,True,1,16,28.8,25.1,0.0,False,92.374,17,92.767
+PER,Cadillac,2026,22,Lusail,HARD,17,True,1,17,28.9,25.1,0.0,False,92.767,18,93.972
+PER,Cadillac,2026,22,Lusail,HARD,18,True,1,18,28.9,25.1,0.0,False,93.972,19,92.228
+PER,Cadillac,2026,22,Lusail,HARD,19,True,1,19,28.6,25.1,0.0,False,92.228,20,92.71
+PER,Cadillac,2026,22,Lusail,HARD,2,True,2,23,28.7,25.2,0.0,False,90.064,24,90.195
+PER,Cadillac,2026,22,Lusail,HARD,3,True,2,24,28.8,25.1,0.0,False,90.195,25,90.102
+PER,Cadillac,2026,22,Lusail,HARD,4,True,2,25,28.6,25.2,0.0,False,90.102,26,90.084
+PER,Cadillac,2026,22,Lusail,HARD,5,True,2,26,28.6,25.2,0.0,False,90.084,27,91.547
+PER,Cadillac,2026,22,Lusail,HARD,6,True,2,27,28.9,25.1,0.0,False,91.547,28,90.744
+PER,Cadillac,2026,22,Lusail,HARD,7,True,2,28,28.5,25.1,0.0,False,90.744,29,90.834
+PER,Cadillac,2026,22,Lusail,HARD,8,True,2,29,28.5,25.1,0.0,False,90.834,30,92.717
+PER,Cadillac,2026,22,Lusail,HARD,9,True,2,30,28.7,25.1,0.0,False,92.717,31,90.111
+PER,Cadillac,2026,22,Lusail,HARD,10,True,2,31,28.6,25.1,0.0,False,90.111,32,91.934
+PER,Cadillac,2026,22,Lusail,HARD,11,True,2,32,28.6,25.1,0.0,False,91.934,33,90.807
+PER,Cadillac,2026,22,Lusail,HARD,12,True,2,33,28.5,25.1,0.0,False,90.807,34,91.043
+PER,Cadillac,2026,22,Lusail,HARD,13,True,2,34,28.5,25.1,0.0,False,91.043,35,91.709
+PER,Cadillac,2026,22,Lusail,HARD,14,True,2,35,28.5,25.1,0.0,False,91.709,36,91.183
+PER,Cadillac,2026,22,Lusail,HARD,15,True,2,36,28.5,25.1,0.0,False,91.183,37,93.875
+PER,Cadillac,2026,22,Lusail,HARD,16,True,2,37,28.5,25.0,0.0,False,93.875,38,91.735
+PER,Cadillac,2026,22,Lusail,HARD,17,True,2,38,28.5,25.0,0.0,False,91.735,39,92.398
+PER,Cadillac,2026,22,Lusail,HARD,18,True,2,39,28.4,25.0,0.0,False,92.398,40,91.35
+PER,Cadillac,2026,22,Lusail,HARD,19,True,2,40,28.5,25.0,0.0,False,91.35,41,90.723
+PER,Cadillac,2026,22,Lusail,HARD,20,True,2,41,28.5,25.0,0.0,False,90.723,42,90.496
+PER,Cadillac,2026,22,Lusail,HARD,21,True,2,42,28.3,25.0,0.0,False,90.496,43,92.84
+PER,Cadillac,2026,22,Lusail,HARD,22,True,2,43,28.4,25.0,0.0,False,92.84,44,90.781
+PER,Cadillac,2026,22,Lusail,MEDIUM,2,True,3,47,28.4,25.1,0.0,False,88.557,48,88.727
+PER,Cadillac,2026,22,Lusail,MEDIUM,3,True,3,48,28.3,25.1,0.0,False,88.727,49,88.748
+PER,Cadillac,2026,22,Lusail,MEDIUM,4,True,3,49,28.2,25.1,0.0,False,88.748,50,88.764
+PER,Cadillac,2026,22,Lusail,MEDIUM,5,True,3,50,28.4,25.0,0.0,False,88.764,51,88.868
+PER,Cadillac,2026,22,Lusail,MEDIUM,6,True,3,51,28.4,25.0,0.0,False,88.868,52,92.204
+PER,Cadillac,2026,22,Lusail,MEDIUM,7,True,3,52,28.3,24.9,0.0,False,92.204,53,90.399
+PER,Cadillac,2026,22,Lusail,MEDIUM,8,True,3,53,28.3,24.9,0.0,False,90.399,54,90.222
+PER,Cadillac,2026,22,Lusail,MEDIUM,9,True,3,54,28.3,24.7,0.0,False,90.222,55,89.947
+ANT,Mercedes,2026,22,Lusail,MEDIUM,2,True,1,2,28.9,25.0,0.0,False,87.899,3,87.662
+ANT,Mercedes,2026,22,Lusail,MEDIUM,3,True,1,3,29.0,25.0,0.0,False,87.662,4,89.359
+ANT,Mercedes,2026,22,Lusail,MEDIUM,4,True,1,4,29.3,25.0,0.0,False,89.359,5,88.154
+ANT,Mercedes,2026,22,Lusail,MEDIUM,5,True,1,5,29.0,25.1,0.0,False,88.154,6,88.183
+ANT,Mercedes,2026,22,Lusail,MEDIUM,6,True,1,6,29.1,25.1,0.0,False,88.183,7,88.204
+ANT,Mercedes,2026,22,Lusail,MEDIUM,7,True,1,7,28.9,25.1,0.0,False,88.204,8,87.982
+ANT,Mercedes,2026,22,Lusail,MEDIUM,8,True,1,8,29.3,25.2,0.0,False,87.982,9,88.1
+ANT,Mercedes,2026,22,Lusail,MEDIUM,9,True,1,9,29.0,25.2,0.0,False,88.1,10,88.12
+ANT,Mercedes,2026,22,Lusail,HARD,2,True,2,13,28.6,25.1,0.0,False,89.423,14,87.2
+ANT,Mercedes,2026,22,Lusail,HARD,3,True,2,14,28.8,25.1,0.0,False,87.2,15,86.962
+ANT,Mercedes,2026,22,Lusail,HARD,4,True,2,15,28.9,25.1,0.0,False,86.962,16,87.317
+ANT,Mercedes,2026,22,Lusail,HARD,5,True,2,16,28.8,25.1,0.0,False,87.317,17,87.311
+ANT,Mercedes,2026,22,Lusail,HARD,6,True,2,17,28.9,25.1,0.0,False,87.311,18,87.324
+ANT,Mercedes,2026,22,Lusail,HARD,7,True,2,18,28.8,25.2,0.0,False,87.324,19,87.259
+ANT,Mercedes,2026,22,Lusail,HARD,8,True,2,19,28.8,25.1,0.0,False,87.259,20,87.776
+ANT,Mercedes,2026,22,Lusail,HARD,9,True,2,20,28.6,25.1,0.0,False,87.776,21,87.469
+ANT,Mercedes,2026,22,Lusail,HARD,10,True,2,21,28.8,25.1,0.0,False,87.469,22,88.107
+ANT,Mercedes,2026,22,Lusail,HARD,11,True,2,22,28.8,25.1,0.0,False,88.107,23,87.682
+ANT,Mercedes,2026,22,Lusail,HARD,12,True,2,23,28.8,25.1,0.0,False,87.682,24,87.813
+ANT,Mercedes,2026,22,Lusail,HARD,13,True,2,24,28.7,25.2,0.0,False,87.813,25,87.508
+ANT,Mercedes,2026,22,Lusail,HARD,14,True,2,25,28.9,25.2,0.0,False,87.508,26,87.422
+ANT,Mercedes,2026,22,Lusail,HARD,15,True,2,26,28.6,25.2,0.0,False,87.422,27,87.643
+ANT,Mercedes,2026,22,Lusail,HARD,16,True,2,27,28.7,25.2,0.0,False,87.643,28,87.828
+ANT,Mercedes,2026,22,Lusail,HARD,17,True,2,28,28.9,25.1,0.0,False,87.828,29,87.497
+ANT,Mercedes,2026,22,Lusail,HARD,18,True,2,29,28.7,25.1,0.0,False,87.497,30,88.123
+ANT,Mercedes,2026,22,Lusail,HARD,19,True,2,30,28.5,25.1,0.0,False,88.123,31,88.293
+ANT,Mercedes,2026,22,Lusail,HARD,20,True,2,31,28.6,25.1,0.0,False,88.293,32,87.585
+ANT,Mercedes,2026,22,Lusail,HARD,21,True,2,32,28.6,25.1,0.0,False,87.585,33,87.794
+ANT,Mercedes,2026,22,Lusail,HARD,22,True,2,33,28.5,25.1,0.0,False,87.794,34,87.697
+ANT,Mercedes,2026,22,Lusail,HARD,2,True,3,37,28.7,25.1,0.0,False,85.407,38,86.508
+ANT,Mercedes,2026,22,Lusail,HARD,3,True,3,38,28.5,25.0,0.0,False,86.508,39,85.871
+ANT,Mercedes,2026,22,Lusail,HARD,4,True,3,39,28.3,25.0,0.0,False,85.871,40,86.262
+ANT,Mercedes,2026,22,Lusail,HARD,5,True,3,40,28.4,25.0,0.0,False,86.262,41,86.015
+ANT,Mercedes,2026,22,Lusail,HARD,6,True,3,41,28.4,25.0,0.0,False,86.015,42,86.107
+ANT,Mercedes,2026,22,Lusail,HARD,7,True,3,42,28.5,25.0,0.0,False,86.107,43,86.264
+ANT,Mercedes,2026,22,Lusail,HARD,8,True,3,43,28.5,25.0,0.0,False,86.264,44,87.025
+ANT,Mercedes,2026,22,Lusail,HARD,9,True,3,44,28.3,25.0,0.0,False,87.025,45,86.049
+ANT,Mercedes,2026,22,Lusail,HARD,10,True,3,45,28.4,25.0,0.0,False,86.049,46,86.444
+ANT,Mercedes,2026,22,Lusail,HARD,11,True,3,46,28.3,25.1,0.0,False,86.444,47,86.109
+ANT,Mercedes,2026,22,Lusail,HARD,12,True,3,47,0.0,25.1,0.0,False,86.109,48,86.026
+ANT,Mercedes,2026,22,Lusail,HARD,13,True,3,48,28.4,25.1,0.0,False,86.026,49,85.838
+ANT,Mercedes,2026,22,Lusail,HARD,14,True,3,49,28.3,25.1,0.0,False,85.838,50,85.998
+ANT,Mercedes,2026,22,Lusail,HARD,15,True,3,50,28.3,25.1,0.0,False,85.998,51,87.045
+ANT,Mercedes,2026,22,Lusail,HARD,16,True,3,51,28.3,25.1,0.0,False,87.045,52,86.757
+ANT,Mercedes,2026,22,Lusail,HARD,17,True,3,52,28.2,25.1,0.0,False,86.757,53,86.226
+ANT,Mercedes,2026,22,Lusail,HARD,18,True,3,53,28.4,25.0,0.0,False,86.226,54,85.651
+ANT,Mercedes,2026,22,Lusail,HARD,19,True,3,54,28.4,25.0,0.0,False,85.651,55,87.0
+ANT,Mercedes,2026,22,Lusail,HARD,20,True,3,55,28.3,24.9,0.0,False,87.0,56,85.79
+ANT,Mercedes,2026,22,Lusail,HARD,21,True,3,56,28.1,24.8,0.0,False,85.79,57,85.799
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,2,True,1,2,28.9,25.0,0.0,False,92.134,3,91.051
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,3,True,1,3,29.1,25.0,0.0,False,91.051,4,90.878
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,4,True,1,4,29.3,25.0,0.0,False,90.878,5,91.34
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,5,True,1,5,29.2,25.1,0.0,False,91.34,6,91.355
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,6,True,1,6,29.1,25.1,0.0,False,91.355,7,91.577
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,7,True,1,7,29.0,25.1,0.0,False,91.577,8,91.298
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,8,True,1,8,29.3,25.2,0.0,False,91.298,9,91.471
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,9,True,1,9,29.0,25.2,0.0,False,91.471,10,91.327
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,12,True,1,12,28.7,25.1,0.0,False,90.681,13,90.673
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,13,True,1,13,28.6,25.1,0.0,False,90.673,14,90.72
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,14,True,1,14,28.9,25.1,0.0,False,90.72,15,90.821
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,15,True,1,15,28.9,25.1,0.0,False,90.821,16,91.044
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,16,True,1,16,28.8,25.1,0.0,False,91.044,17,91.66
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,2,True,2,20,28.8,25.1,0.0,False,89.309,21,89.718
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,3,True,2,21,28.8,25.1,0.0,False,89.718,22,89.65
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,4,True,2,22,28.8,25.1,0.0,False,89.65,23,89.718
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,5,True,2,23,28.7,25.2,0.0,False,89.718,24,89.711
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,6,True,2,24,28.9,25.2,0.0,False,89.711,25,89.78
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,7,True,2,25,28.6,25.2,0.0,False,89.78,26,89.726
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,8,True,2,26,28.7,25.2,0.0,False,89.726,27,89.796
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,9,True,2,27,28.9,25.1,0.0,False,89.796,28,90.375
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,10,True,2,28,28.7,25.1,0.0,False,90.375,29,91.807
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,11,True,2,29,28.5,25.1,0.0,False,91.807,30,90.796
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,12,True,2,30,28.6,25.1,0.0,False,90.796,31,91.392
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,13,True,2,31,28.6,25.1,0.0,False,91.392,32,90.743
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,14,True,2,32,28.5,25.1,0.0,False,90.743,33,90.134
+ALO,Aston Martin,2026,22,Lusail,MEDIUM,15,True,2,33,28.5,25.1,0.0,False,90.134,34,90.13
+LEC,Ferrari,2026,22,Lusail,MEDIUM,2,True,1,2,28.9,25.0,0.0,False,89.781,3,89.08
+LEC,Ferrari,2026,22,Lusail,MEDIUM,3,True,1,3,29.1,25.0,0.0,False,89.08,4,88.732
+LEC,Ferrari,2026,22,Lusail,MEDIUM,4,True,1,4,29.3,25.0,0.0,False,88.732,5,89.205
+LEC,Ferrari,2026,22,Lusail,MEDIUM,5,True,1,5,29.0,25.1,0.0,False,89.205,6,89.13
+LEC,Ferrari,2026,22,Lusail,MEDIUM,6,True,1,6,29.1,25.1,0.0,False,89.13,7,89.448
+LEC,Ferrari,2026,22,Lusail,MEDIUM,7,True,1,7,28.9,25.1,0.0,False,89.448,8,89.802
+LEC,Ferrari,2026,22,Lusail,MEDIUM,8,True,1,8,29.3,25.2,0.0,False,89.802,9,89.651
+LEC,Ferrari,2026,22,Lusail,MEDIUM,9,True,1,9,29.0,25.2,0.0,False,89.651,10,89.586
+LEC,Ferrari,2026,22,Lusail,MEDIUM,12,True,1,12,28.8,25.1,0.0,False,88.503,13,88.878
+LEC,Ferrari,2026,22,Lusail,MEDIUM,13,True,1,13,28.6,25.1,0.0,False,88.878,14,89.693
+LEC,Ferrari,2026,22,Lusail,HARD,2,True,2,17,28.9,25.1,0.0,False,88.34,18,88.591
+LEC,Ferrari,2026,22,Lusail,HARD,3,True,2,18,28.9,25.1,0.0,False,88.591,19,87.7
+LEC,Ferrari,2026,22,Lusail,HARD,4,True,2,19,28.8,25.1,0.0,False,87.7,20,87.805
+LEC,Ferrari,2026,22,Lusail,HARD,5,True,2,20,28.8,25.1,0.0,False,87.805,21,88.103
+LEC,Ferrari,2026,22,Lusail,HARD,8,True,2,23,28.8,25.1,0.0,False,88.191,24,88.257
+LEC,Ferrari,2026,22,Lusail,HARD,9,True,2,24,28.7,25.2,0.0,False,88.257,25,88.177
+LEC,Ferrari,2026,22,Lusail,HARD,10,True,2,25,28.8,25.1,0.0,False,88.177,26,88.453
+LEC,Ferrari,2026,22,Lusail,HARD,11,True,2,26,28.6,25.2,0.0,False,88.453,27,88.609
+LEC,Ferrari,2026,22,Lusail,HARD,12,True,2,27,28.6,25.2,0.0,False,88.609,28,88.737
+LEC,Ferrari,2026,22,Lusail,HARD,13,True,2,28,28.9,25.1,0.0,False,88.737,29,88.029
+LEC,Ferrari,2026,22,Lusail,HARD,2,True,3,32,28.5,25.1,0.0,False,88.631,33,87.324
+LEC,Ferrari,2026,22,Lusail,HARD,3,True,3,33,28.6,25.1,0.0,False,87.324,34,87.002
+LEC,Ferrari,2026,22,Lusail,HARD,4,True,3,34,28.6,25.1,0.0,False,87.002,35,87.075
+LEC,Ferrari,2026,22,Lusail,HARD,5,True,3,35,28.5,25.1,0.0,False,87.075,36,86.985
+LEC,Ferrari,2026,22,Lusail,HARD,6,True,3,36,28.5,25.1,0.0,False,86.985,37,87.228
+LEC,Ferrari,2026,22,Lusail,HARD,7,True,3,37,28.5,25.1,0.0,False,87.228,38,87.247
+LEC,Ferrari,2026,22,Lusail,HARD,8,True,3,38,28.5,25.0,0.0,False,87.247,39,86.871
+LEC,Ferrari,2026,22,Lusail,HARD,9,True,3,39,28.5,25.0,0.0,False,86.871,40,86.864
+LEC,Ferrari,2026,22,Lusail,HARD,10,True,3,40,28.4,25.0,0.0,False,86.864,41,86.969
+LEC,Ferrari,2026,22,Lusail,HARD,11,True,3,41,28.5,25.0,0.0,False,86.969,42,86.871
+LEC,Ferrari,2026,22,Lusail,HARD,12,True,3,42,28.3,25.0,0.0,False,86.871,43,87.335
+LEC,Ferrari,2026,22,Lusail,HARD,13,True,3,43,28.3,25.0,0.0,False,87.335,44,87.002
+LEC,Ferrari,2026,22,Lusail,HARD,14,True,3,44,28.5,25.0,0.0,False,87.002,45,86.772
+LEC,Ferrari,2026,22,Lusail,HARD,15,True,3,45,28.3,25.1,0.0,False,86.772,46,87.077
+LEC,Ferrari,2026,22,Lusail,HARD,16,True,3,46,28.5,25.1,0.0,False,87.077,47,87.203
+LEC,Ferrari,2026,22,Lusail,HARD,17,True,3,47,0.0,25.1,0.0,False,87.203,48,87.061
+LEC,Ferrari,2026,22,Lusail,HARD,18,True,3,48,28.3,25.1,0.0,False,87.061,49,86.916
+LEC,Ferrari,2026,22,Lusail,HARD,19,True,3,49,28.4,25.1,0.0,False,86.916,50,86.893
+LEC,Ferrari,2026,22,Lusail,HARD,20,True,3,50,28.3,25.1,0.0,False,86.893,51,86.676
+LEC,Ferrari,2026,22,Lusail,HARD,21,True,3,51,28.2,25.1,0.0,False,86.676,52,86.471
+LEC,Ferrari,2026,22,Lusail,HARD,22,True,3,52,28.4,25.0,0.0,False,86.471,53,86.513
+LEC,Ferrari,2026,22,Lusail,HARD,23,True,3,53,28.4,25.0,0.0,False,86.513,54,86.815
+LEC,Ferrari,2026,22,Lusail,HARD,24,True,3,54,28.3,24.9,0.0,False,86.815,55,87.029
+LEC,Ferrari,2026,22,Lusail,HARD,25,True,3,55,28.3,24.9,0.0,False,87.029,56,87.32
+LEC,Ferrari,2026,22,Lusail,HARD,26,True,3,56,28.1,24.8,0.0,False,87.32,57,87.201
+STR,Aston Martin,2026,22,Lusail,MEDIUM,2,True,1,2,28.9,25.0,0.0,False,92.228,3,92.194
+STR,Aston Martin,2026,22,Lusail,MEDIUM,3,True,1,3,29.1,25.0,0.0,False,92.194,4,91.67
+STR,Aston Martin,2026,22,Lusail,MEDIUM,4,True,1,4,29.3,25.0,0.0,False,91.67,5,92.222
+STR,Aston Martin,2026,22,Lusail,MEDIUM,5,True,1,5,29.2,25.1,0.0,False,92.222,6,91.933
+STR,Aston Martin,2026,22,Lusail,MEDIUM,6,True,1,6,29.1,25.1,0.0,False,91.933,7,92.25
+STR,Aston Martin,2026,22,Lusail,MEDIUM,4,True,2,12,28.7,25.1,0.0,False,90.214,13,90.614
+STR,Aston Martin,2026,22,Lusail,MEDIUM,5,True,2,13,28.8,25.1,0.0,False,90.614,14,90.556
+STR,Aston Martin,2026,22,Lusail,MEDIUM,6,True,2,14,28.9,25.1,0.0,False,90.556,15,90.731
+STR,Aston Martin,2026,22,Lusail,MEDIUM,7,True,2,15,28.8,25.1,0.0,False,90.731,16,90.838
+STR,Aston Martin,2026,22,Lusail,MEDIUM,8,True,2,16,28.8,25.1,0.0,False,90.838,17,91.38
+STR,Aston Martin,2026,22,Lusail,MEDIUM,9,True,2,17,28.8,25.2,0.0,False,91.38,18,91.552
+STR,Aston Martin,2026,22,Lusail,MEDIUM,10,True,2,18,28.9,25.1,0.0,False,91.552,19,92.893
+STR,Aston Martin,2026,22,Lusail,MEDIUM,11,True,2,19,28.6,25.1,0.0,False,92.893,20,91.889
+STR,Aston Martin,2026,22,Lusail,MEDIUM,12,True,2,20,28.8,25.1,0.0,False,91.889,21,94.043
+STR,Aston Martin,2026,22,Lusail,MEDIUM,13,True,2,21,28.8,25.1,0.0,False,94.043,22,95.541
+STR,Aston Martin,2026,22,Lusail,MEDIUM,14,True,2,22,28.8,25.1,0.0,False,95.541,23,95.233
+ALB,Williams,2026,22,Lusail,MEDIUM,2,True,1,2,28.9,25.0,0.0,False,92.345,3,92.679
+ALB,Williams,2026,22,Lusail,MEDIUM,3,True,1,3,29.1,25.0,0.0,False,92.679,4,91.177
+ALB,Williams,2026,22,Lusail,MEDIUM,4,True,1,4,29.3,25.0,0.0,False,91.177,5,90.98
+ALB,Williams,2026,22,Lusail,MEDIUM,5,True,1,5,29.2,25.1,0.0,False,90.98,6,91.162
+ALB,Williams,2026,22,Lusail,MEDIUM,6,True,1,6,29.1,25.1,0.0,False,91.162,7,91.588
+ALB,Williams,2026,22,Lusail,MEDIUM,7,True,1,7,29.0,25.1,0.0,False,91.588,8,91.561
+ALB,Williams,2026,22,Lusail,MEDIUM,8,True,1,8,29.3,25.2,0.0,False,91.561,9,93.083
+ALB,Williams,2026,22,Lusail,MEDIUM,9,True,1,9,29.0,25.2,0.0,False,93.083,10,91.717
+ALB,Williams,2026,22,Lusail,MEDIUM,12,True,1,12,28.7,25.1,0.0,False,91.157,13,91.005
+ALB,Williams,2026,22,Lusail,MEDIUM,13,True,1,13,28.6,25.1,0.0,False,91.005,14,90.9
+ALB,Williams,2026,22,Lusail,MEDIUM,14,True,1,14,28.9,25.1,0.0,False,90.9,15,91.722
+ALB,Williams,2026,22,Lusail,HARD,2,True,2,18,28.9,25.1,0.0,False,89.87,19,89.857
+ALB,Williams,2026,22,Lusail,HARD,3,True,2,19,28.6,25.1,0.0,False,89.857,20,91.214
+ALB,Williams,2026,22,Lusail,HARD,4,True,2,20,28.8,25.1,0.0,False,91.214,21,89.546
+ALB,Williams,2026,22,Lusail,HARD,5,True,2,21,28.8,25.1,0.0,False,89.546,22,89.802
+ALB,Williams,2026,22,Lusail,HARD,6,True,2,22,28.8,25.1,0.0,False,89.802,23,89.978
+ALB,Williams,2026,22,Lusail,HARD,7,True,2,23,28.7,25.2,0.0,False,89.978,24,90.107
+ALB,Williams,2026,22,Lusail,HARD,8,True,2,24,28.9,25.2,0.0,False,90.107,25,90.284
+ALB,Williams,2026,22,Lusail,HARD,9,True,2,25,28.6,25.2,0.0,False,90.284,26,91.129
+ALB,Williams,2026,22,Lusail,HARD,10,True,2,26,28.7,25.2,0.0,False,91.129,27,92.128
+ALB,Williams,2026,22,Lusail,HARD,11,True,2,27,28.9,25.1,0.0,False,92.128,28,90.756
+ALB,Williams,2026,22,Lusail,HARD,12,True,2,28,28.7,25.1,0.0,False,90.756,29,90.723
+ALB,Williams,2026,22,Lusail,HARD,13,True,2,29,28.5,25.1,0.0,False,90.723,30,90.651
+ALB,Williams,2026,22,Lusail,HARD,14,True,2,30,28.6,25.1,0.0,False,90.651,31,92.353
+ALB,Williams,2026,22,Lusail,HARD,15,True,2,31,28.6,25.1,0.0,False,92.353,32,91.185
+ALB,Williams,2026,22,Lusail,HARD,2,True,3,35,28.5,25.1,0.0,False,92.34,36,88.746
+ALB,Williams,2026,22,Lusail,HARD,3,True,3,36,28.5,25.1,0.0,False,88.746,37,88.841
+ALB,Williams,2026,22,Lusail,HARD,4,True,3,37,28.5,25.0,0.0,False,88.841,38,89.352
+ALB,Williams,2026,22,Lusail,HARD,5,True,3,38,28.5,25.0,0.0,False,89.352,39,88.813
+ALB,Williams,2026,22,Lusail,HARD,6,True,3,39,28.4,25.0,0.0,False,88.813,40,88.498
+ALB,Williams,2026,22,Lusail,HARD,7,True,3,40,28.5,25.0,0.0,False,88.498,41,89.208
+ALB,Williams,2026,22,Lusail,HARD,8,True,3,41,28.3,25.0,0.0,False,89.208,42,89.03
+ALB,Williams,2026,22,Lusail,HARD,9,True,3,42,28.3,25.0,0.0,False,89.03,43,88.931
+ALB,Williams,2026,22,Lusail,HARD,10,True,3,43,28.5,25.0,0.0,False,88.931,44,88.949
+ALB,Williams,2026,22,Lusail,HARD,11,True,3,44,28.3,25.1,0.0,False,88.949,45,89.006
+ALB,Williams,2026,22,Lusail,HARD,12,True,3,45,28.5,25.1,0.0,False,89.006,46,89.122
+ALB,Williams,2026,22,Lusail,HARD,13,True,3,46,28.4,25.1,0.0,False,89.122,47,89.175
+ALB,Williams,2026,22,Lusail,HARD,14,True,3,47,28.3,25.1,0.0,False,89.175,48,89.16
+ALB,Williams,2026,22,Lusail,HARD,15,True,3,48,28.3,25.1,0.0,False,89.16,49,89.103
+ALB,Williams,2026,22,Lusail,HARD,16,True,3,49,28.3,25.1,0.0,False,89.103,50,91.134
+ALB,Williams,2026,22,Lusail,HARD,17,True,3,50,28.2,25.1,0.0,False,91.134,51,88.961
+ALB,Williams,2026,22,Lusail,HARD,18,True,3,51,28.4,25.0,0.0,False,88.961,52,88.69
+ALB,Williams,2026,22,Lusail,HARD,19,True,3,52,28.4,25.0,0.0,False,88.69,53,88.837
+ALB,Williams,2026,22,Lusail,HARD,20,True,3,53,28.3,24.9,0.0,False,88.837,54,88.817
+ALB,Williams,2026,22,Lusail,HARD,21,True,3,54,28.1,24.8,0.0,False,88.817,55,89.13
+HUL,Audi,2026,22,Lusail,MEDIUM,2,True,1,2,28.9,25.0,0.0,False,91.983,3,90.712
+HUL,Audi,2026,22,Lusail,MEDIUM,3,True,1,3,29.1,25.0,0.0,False,90.712,4,90.539
+HUL,Audi,2026,22,Lusail,MEDIUM,4,True,1,4,29.3,25.0,0.0,False,90.539,5,91.109
+HUL,Audi,2026,22,Lusail,MEDIUM,5,True,1,5,29.2,25.1,0.0,False,91.109,6,90.622
+HUL,Audi,2026,22,Lusail,MEDIUM,6,True,1,6,29.1,25.1,0.0,False,90.622,7,90.956
+HUL,Audi,2026,22,Lusail,MEDIUM,7,True,1,7,29.0,25.1,0.0,False,90.956,8,91.102
+HUL,Audi,2026,22,Lusail,MEDIUM,8,True,1,8,29.3,25.2,0.0,False,91.102,9,90.831
+HUL,Audi,2026,22,Lusail,HARD,2,True,2,12,28.7,25.1,0.0,False,88.902,13,88.875
+HUL,Audi,2026,22,Lusail,HARD,3,True,2,13,28.6,25.1,0.0,False,88.875,14,90.393
+HUL,Audi,2026,22,Lusail,HARD,4,True,2,14,28.9,25.1,0.0,False,90.393,15,89.364
+HUL,Audi,2026,22,Lusail,HARD,5,True,2,15,28.9,25.1,0.0,False,89.364,16,89.24
+HUL,Audi,2026,22,Lusail,HARD,6,True,2,16,28.8,25.1,0.0,False,89.24,17,89.502
+HUL,Audi,2026,22,Lusail,HARD,7,True,2,17,28.9,25.1,0.0,False,89.502,18,89.452
+HUL,Audi,2026,22,Lusail,HARD,8,True,2,18,28.9,25.1,0.0,False,89.452,19,89.671
+HUL,Audi,2026,22,Lusail,HARD,9,True,2,19,28.8,25.1,0.0,False,89.671,20,89.641
+HUL,Audi,2026,22,Lusail,HARD,10,True,2,20,28.8,25.1,0.0,False,89.641,21,89.65
+HUL,Audi,2026,22,Lusail,HARD,13,True,2,23,28.8,25.1,0.0,False,89.362,24,89.211
+HUL,Audi,2026,22,Lusail,HARD,14,True,2,24,28.9,25.2,0.0,False,89.211,25,89.213
+HUL,Audi,2026,22,Lusail,HARD,15,True,2,25,28.8,25.1,0.0,False,89.213,26,89.805
+HUL,Audi,2026,22,Lusail,HARD,16,True,2,26,28.7,25.2,0.0,False,89.805,27,89.615
+HUL,Audi,2026,22,Lusail,HARD,17,True,2,27,28.6,25.2,0.0,False,89.615,28,89.567
+HUL,Audi,2026,22,Lusail,HARD,18,True,2,28,28.7,25.1,0.0,False,89.567,29,89.242
+HUL,Audi,2026,22,Lusail,HARD,19,True,2,29,28.5,25.1,0.0,False,89.242,30,89.434
+HUL,Audi,2026,22,Lusail,HARD,20,True,2,30,28.6,25.1,0.0,False,89.434,31,89.547
+HUL,Audi,2026,22,Lusail,HARD,21,True,2,31,28.7,25.1,0.0,False,89.547,32,88.919
+HUL,Audi,2026,22,Lusail,HARD,22,True,2,32,28.5,25.1,0.0,False,88.919,33,89.583
+HUL,Audi,2026,22,Lusail,HARD,23,True,2,33,28.6,25.1,0.0,False,89.583,34,89.302
+HUL,Audi,2026,22,Lusail,HARD,24,True,2,34,28.6,25.1,0.0,False,89.302,35,88.584
+HUL,Audi,2026,22,Lusail,HARD,25,True,2,35,28.5,25.1,0.0,False,88.584,36,88.48
+HUL,Audi,2026,22,Lusail,MEDIUM,2,True,3,39,28.5,25.0,0.0,False,87.533,40,87.656
+HUL,Audi,2026,22,Lusail,MEDIUM,3,True,3,40,28.4,25.0,0.0,False,87.656,41,87.621
+HUL,Audi,2026,22,Lusail,MEDIUM,4,True,3,41,28.5,25.0,0.0,False,87.621,42,89.855
+HUL,Audi,2026,22,Lusail,MEDIUM,5,True,3,42,28.5,25.0,0.0,False,89.855,43,88.004
+HUL,Audi,2026,22,Lusail,MEDIUM,6,True,3,43,28.3,25.0,0.0,False,88.004,44,88.094
+HUL,Audi,2026,22,Lusail,MEDIUM,7,True,3,44,28.4,25.0,0.0,False,88.094,45,88.402
+HUL,Audi,2026,22,Lusail,MEDIUM,8,True,3,45,28.3,25.1,0.0,False,88.402,46,88.668
+HUL,Audi,2026,22,Lusail,MEDIUM,9,True,3,46,0.0,25.1,0.0,False,88.668,47,88.378
+HUL,Audi,2026,22,Lusail,MEDIUM,10,True,3,47,28.4,25.1,0.0,False,88.378,48,88.373
+HUL,Audi,2026,22,Lusail,MEDIUM,11,True,3,48,28.4,25.1,0.0,False,88.373,49,88.472
+HUL,Audi,2026,22,Lusail,MEDIUM,12,True,3,49,28.3,25.1,0.0,False,88.472,50,88.677
+HUL,Audi,2026,22,Lusail,MEDIUM,13,True,3,50,28.2,25.1,0.0,False,88.677,51,88.252
+HUL,Audi,2026,22,Lusail,MEDIUM,14,True,3,51,28.2,25.1,0.0,False,88.252,52,88.336
+HUL,Audi,2026,22,Lusail,MEDIUM,15,True,3,52,28.4,25.0,0.0,False,88.336,53,88.404
+HUL,Audi,2026,22,Lusail,MEDIUM,16,True,3,53,28.4,25.0,0.0,False,88.404,54,88.373
+HUL,Audi,2026,22,Lusail,MEDIUM,17,True,3,54,28.3,24.9,0.0,False,88.373,55,91.679
+HUL,Audi,2026,22,Lusail,MEDIUM,18,True,3,55,28.1,24.8,0.0,False,91.679,56,89.891
+LAW,Racing Bulls,2026,22,Lusail,MEDIUM,2,True,1,2,28.9,25.0,0.0,False,90.395,3,89.961
+LAW,Racing Bulls,2026,22,Lusail,MEDIUM,3,True,1,3,29.1,25.0,0.0,False,89.961,4,90.145
+LAW,Racing Bulls,2026,22,Lusail,MEDIUM,4,True,1,4,29.3,25.0,0.0,False,90.145,5,90.091
+LAW,Racing Bulls,2026,22,Lusail,MEDIUM,5,True,1,5,29.2,25.1,0.0,False,90.091,6,89.892
+LAW,Racing Bulls,2026,22,Lusail,MEDIUM,6,True,1,6,29.1,25.1,0.0,False,89.892,7,90.058
+LAW,Racing Bulls,2026,22,Lusail,MEDIUM,7,True,1,7,29.0,25.1,0.0,False,90.058,8,90.258
+LAW,Racing Bulls,2026,22,Lusail,MEDIUM,8,True,1,8,29.3,25.2,0.0,False,90.258,9,90.479
+LAW,Racing Bulls,2026,22,Lusail,MEDIUM,9,True,1,9,29.0,25.2,0.0,False,90.479,10,90.213
+LAW,Racing Bulls,2026,22,Lusail,MEDIUM,12,True,1,12,28.8,25.1,0.0,False,90.58,13,90.314
+LAW,Racing Bulls,2026,22,Lusail,MEDIUM,13,True,1,13,28.6,25.1,0.0,False,90.314,14,91.669
+LAW,Racing Bulls,2026,22,Lusail,MEDIUM,14,True,1,14,28.8,25.1,0.0,False,91.669,15,90.865
+LAW,Racing Bulls,2026,22,Lusail,HARD,2,True,2,18,28.9,25.1,0.0,False,88.77,19,89.072
+LAW,Racing Bulls,2026,22,Lusail,HARD,3,True,2,19,28.8,25.1,0.0,False,89.072,20,89.477
+LAW,Racing Bulls,2026,22,Lusail,HARD,4,True,2,20,28.8,25.1,0.0,False,89.477,21,89.471
+LAW,Racing Bulls,2026,22,Lusail,HARD,7,True,2,23,28.8,25.1,0.0,False,89.51,24,88.787
+LAW,Racing Bulls,2026,22,Lusail,HARD,8,True,2,24,28.9,25.2,0.0,False,88.787,25,89.441
+LAW,Racing Bulls,2026,22,Lusail,HARD,9,True,2,25,28.8,25.1,0.0,False,89.441,26,89.127
+LAW,Racing Bulls,2026,22,Lusail,HARD,10,True,2,26,28.7,25.2,0.0,False,89.127,27,89.307
+LAW,Racing Bulls,2026,22,Lusail,HARD,11,True,2,27,28.6,25.2,0.0,False,89.307,28,89.074
+LAW,Racing Bulls,2026,22,Lusail,HARD,12,True,2,28,28.7,25.1,0.0,False,89.074,29,89.319
+LAW,Racing Bulls,2026,22,Lusail,HARD,13,True,2,29,28.5,25.1,0.0,False,89.319,30,89.283
+LAW,Racing Bulls,2026,22,Lusail,HARD,2,True,3,33,28.6,25.1,0.0,False,88.298,34,88.38
+LAW,Racing Bulls,2026,22,Lusail,HARD,3,True,3,34,28.6,25.1,0.0,False,88.38,35,88.236
+LAW,Racing Bulls,2026,22,Lusail,HARD,4,True,3,35,28.5,25.1,0.0,False,88.236,36,88.161
+LAW,Racing Bulls,2026,22,Lusail,HARD,5,True,3,36,28.7,25.1,0.0,False,88.161,37,88.594
+LAW,Racing Bulls,2026,22,Lusail,HARD,6,True,3,37,28.5,25.1,0.0,False,88.594,38,88.051
+LAW,Racing Bulls,2026,22,Lusail,HARD,7,True,3,38,28.3,25.0,0.0,False,88.051,39,88.296
+LAW,Racing Bulls,2026,22,Lusail,HARD,8,True,3,39,28.5,25.0,0.0,False,88.296,40,88.424
+LAW,Racing Bulls,2026,22,Lusail,HARD,9,True,3,40,28.4,25.0,0.0,False,88.424,41,88.508
+LAW,Racing Bulls,2026,22,Lusail,HARD,10,True,3,41,28.5,25.0,0.0,False,88.508,42,88.307
+LAW,Racing Bulls,2026,22,Lusail,HARD,11,True,3,42,28.5,25.0,0.0,False,88.307,43,88.457
+LAW,Racing Bulls,2026,22,Lusail,HARD,12,True,3,43,28.3,25.0,0.0,False,88.457,44,88.352
+LAW,Racing Bulls,2026,22,Lusail,HARD,13,True,3,44,28.4,25.0,0.0,False,88.352,45,89.786
+LAW,Racing Bulls,2026,22,Lusail,HARD,14,True,3,45,28.3,25.1,0.0,False,89.786,46,88.934
+LAW,Racing Bulls,2026,22,Lusail,HARD,15,True,3,46,0.0,25.1,0.0,False,88.934,47,88.384
+LAW,Racing Bulls,2026,22,Lusail,HARD,16,True,3,47,28.4,25.1,0.0,False,88.384,48,88.172
+LAW,Racing Bulls,2026,22,Lusail,HARD,17,True,3,48,28.4,25.1,0.0,False,88.172,49,88.303
+LAW,Racing Bulls,2026,22,Lusail,HARD,18,True,3,49,28.3,25.1,0.0,False,88.303,50,88.328
+LAW,Racing Bulls,2026,22,Lusail,HARD,19,True,3,50,28.2,25.1,0.0,False,88.328,51,88.009
+LAW,Racing Bulls,2026,22,Lusail,HARD,20,True,3,51,28.2,25.1,0.0,False,88.009,52,87.765
+LAW,Racing Bulls,2026,22,Lusail,HARD,21,True,3,52,28.4,25.0,0.0,False,87.765,53,87.938
+LAW,Racing Bulls,2026,22,Lusail,HARD,22,True,3,53,28.4,25.0,0.0,False,87.938,54,88.064
+LAW,Racing Bulls,2026,22,Lusail,HARD,23,True,3,54,28.3,24.9,0.0,False,88.064,55,87.84
+LAW,Racing Bulls,2026,22,Lusail,HARD,24,True,3,55,28.1,24.8,0.0,False,87.84,56,87.296
+LIN,Racing Bulls,2026,22,Lusail,MEDIUM,2,True,1,2,28.9,25.0,0.0,False,92.379,3,91.737
+LIN,Racing Bulls,2026,22,Lusail,MEDIUM,3,True,1,3,29.1,25.0,0.0,False,91.737,4,91.244
+LIN,Racing Bulls,2026,22,Lusail,MEDIUM,4,True,1,4,29.3,25.0,0.0,False,91.244,5,91.066
+LIN,Racing Bulls,2026,22,Lusail,MEDIUM,5,True,1,5,29.2,25.1,0.0,False,91.066,6,90.561
+LIN,Racing Bulls,2026,22,Lusail,MEDIUM,6,True,1,6,29.1,25.1,0.0,False,90.561,7,90.789
+LIN,Racing Bulls,2026,22,Lusail,MEDIUM,7,True,1,7,29.0,25.1,0.0,False,90.789,8,91.3
+LIN,Racing Bulls,2026,22,Lusail,MEDIUM,8,True,1,8,29.3,25.2,0.0,False,91.3,9,91.368
+LIN,Racing Bulls,2026,22,Lusail,MEDIUM,9,True,1,9,29.0,25.2,0.0,False,91.368,10,91.284
+COL,Alpine,2026,22,Lusail,HARD,2,True,1,2,28.9,25.0,0.0,False,91.088,3,90.557
+COL,Alpine,2026,22,Lusail,HARD,3,True,1,3,29.1,25.0,0.0,False,90.557,4,90.508
+COL,Alpine,2026,22,Lusail,HARD,4,True,1,4,29.3,25.0,0.0,False,90.508,5,90.468
+COL,Alpine,2026,22,Lusail,HARD,5,True,1,5,29.2,25.1,0.0,False,90.468,6,90.795
+COL,Alpine,2026,22,Lusail,HARD,6,True,1,6,29.1,25.1,0.0,False,90.795,7,90.626
+COL,Alpine,2026,22,Lusail,HARD,7,True,1,7,29.0,25.1,0.0,False,90.626,8,90.683
+COL,Alpine,2026,22,Lusail,HARD,8,True,1,8,29.3,25.2,0.0,False,90.683,9,90.761
+COL,Alpine,2026,22,Lusail,HARD,9,True,1,9,29.0,25.2,0.0,False,90.761,10,90.504
+COL,Alpine,2026,22,Lusail,HARD,12,True,1,12,28.8,25.1,0.0,False,90.726,13,90.377
+COL,Alpine,2026,22,Lusail,HARD,13,True,1,13,28.6,25.1,0.0,False,90.377,14,89.723
+COL,Alpine,2026,22,Lusail,HARD,14,True,1,14,28.8,25.1,0.0,False,89.723,15,89.78
+COL,Alpine,2026,22,Lusail,HARD,15,True,1,15,28.9,25.1,0.0,False,89.78,16,91.003
+COL,Alpine,2026,22,Lusail,HARD,16,True,1,16,28.8,25.1,0.0,False,91.003,17,90.197
+COL,Alpine,2026,22,Lusail,HARD,17,True,1,17,28.9,25.1,0.0,False,90.197,18,89.775
+COL,Alpine,2026,22,Lusail,HARD,18,True,1,18,28.8,25.2,0.0,False,89.775,19,89.62
+COL,Alpine,2026,22,Lusail,HARD,19,True,1,19,28.8,25.1,0.0,False,89.62,20,89.482
+COL,Alpine,2026,22,Lusail,HARD,20,True,1,20,28.6,25.1,0.0,False,89.482,21,89.486
+COL,Alpine,2026,22,Lusail,HARD,23,True,1,23,28.8,25.1,0.0,False,90.827,24,89.58
+COL,Alpine,2026,22,Lusail,HARD,24,True,1,24,28.7,25.2,0.0,False,89.58,25,89.675
+COL,Alpine,2026,22,Lusail,HARD,25,True,1,25,28.8,25.1,0.0,False,89.675,26,89.587
+COL,Alpine,2026,22,Lusail,HARD,2,True,2,29,28.5,25.1,0.0,False,88.585,30,88.715
+COL,Alpine,2026,22,Lusail,HARD,3,True,2,30,28.6,25.1,0.0,False,88.715,31,88.611
+COL,Alpine,2026,22,Lusail,HARD,4,True,2,31,28.7,25.1,0.0,False,88.611,32,88.602
+COL,Alpine,2026,22,Lusail,HARD,5,True,2,32,28.5,25.1,0.0,False,88.602,33,88.917
+COL,Alpine,2026,22,Lusail,HARD,6,True,2,33,28.6,25.1,0.0,False,88.917,34,88.92
+COL,Alpine,2026,22,Lusail,HARD,7,True,2,34,28.6,25.1,0.0,False,88.92,35,89.31
+COL,Alpine,2026,22,Lusail,HARD,8,True,2,35,28.5,25.1,0.0,False,89.31,36,88.823
+COL,Alpine,2026,22,Lusail,HARD,9,True,2,36,28.7,25.1,0.0,False,88.823,37,88.659
+COL,Alpine,2026,22,Lusail,HARD,10,True,2,37,28.5,25.1,0.0,False,88.659,38,88.475
+COL,Alpine,2026,22,Lusail,HARD,11,True,2,38,28.3,25.0,0.0,False,88.475,39,88.536
+COL,Alpine,2026,22,Lusail,HARD,12,True,2,39,28.5,25.0,0.0,False,88.536,40,88.868
+COL,Alpine,2026,22,Lusail,HARD,13,True,2,40,28.4,25.0,0.0,False,88.868,41,88.469
+COL,Alpine,2026,22,Lusail,HARD,14,True,2,41,28.5,25.0,0.0,False,88.469,42,88.493
+COL,Alpine,2026,22,Lusail,HARD,15,True,2,42,28.5,25.0,0.0,False,88.493,43,88.669
+COL,Alpine,2026,22,Lusail,HARD,16,True,2,43,28.3,25.0,0.0,False,88.669,44,88.9
+COL,Alpine,2026,22,Lusail,HARD,17,True,2,44,28.4,25.0,0.0,False,88.9,45,88.77
+COL,Alpine,2026,22,Lusail,MEDIUM,2,True,3,48,28.4,25.1,0.0,False,86.722,49,88.052
+COL,Alpine,2026,22,Lusail,MEDIUM,3,True,3,49,28.3,25.1,0.0,False,88.052,50,87.949
+COL,Alpine,2026,22,Lusail,MEDIUM,4,True,3,50,28.2,25.1,0.0,False,87.949,51,89.428
+COL,Alpine,2026,22,Lusail,MEDIUM,5,True,3,51,28.2,25.1,0.0,False,89.428,52,88.624
+COL,Alpine,2026,22,Lusail,MEDIUM,6,True,3,52,28.4,25.0,0.0,False,88.624,53,89.171
+COL,Alpine,2026,22,Lusail,MEDIUM,7,True,3,53,28.4,25.0,0.0,False,89.171,54,88.019
+COL,Alpine,2026,22,Lusail,MEDIUM,8,True,3,54,28.3,24.9,0.0,False,88.019,55,88.292
+COL,Alpine,2026,22,Lusail,MEDIUM,9,True,3,55,28.1,24.8,0.0,False,88.292,56,88.045
+HAM,Ferrari,2026,22,Lusail,MEDIUM,2,True,1,2,28.9,25.0,0.0,False,89.589,3,89.222
+HAM,Ferrari,2026,22,Lusail,MEDIUM,3,True,1,3,29.1,25.0,0.0,False,89.222,4,88.926
+HAM,Ferrari,2026,22,Lusail,MEDIUM,4,True,1,4,29.3,25.0,0.0,False,88.926,5,89.0
+HAM,Ferrari,2026,22,Lusail,MEDIUM,5,True,1,5,29.0,25.1,0.0,False,89.0,6,89.156
+HAM,Ferrari,2026,22,Lusail,MEDIUM,6,True,1,6,29.1,25.1,0.0,False,89.156,7,89.671
+HAM,Ferrari,2026,22,Lusail,MEDIUM,7,True,1,7,28.9,25.1,0.0,False,89.671,8,89.606
+HAM,Ferrari,2026,22,Lusail,MEDIUM,8,True,1,8,29.3,25.2,0.0,False,89.606,9,89.887
+HAM,Ferrari,2026,22,Lusail,MEDIUM,9,True,1,9,29.0,25.2,0.0,False,89.887,10,89.604
+HAM,Ferrari,2026,22,Lusail,MEDIUM,12,True,1,12,28.8,25.1,0.0,False,90.497,13,89.194
+HAM,Ferrari,2026,22,Lusail,MEDIUM,13,True,1,13,28.6,25.1,0.0,False,89.194,14,88.998
+HAM,Ferrari,2026,22,Lusail,MEDIUM,14,True,1,14,28.8,25.1,0.0,False,88.998,15,88.855
+HAM,Ferrari,2026,22,Lusail,HARD,2,True,2,18,28.9,25.1,0.0,False,87.76,19,87.787
+HAM,Ferrari,2026,22,Lusail,HARD,3,True,2,19,28.8,25.1,0.0,False,87.787,20,87.806
+HAM,Ferrari,2026,22,Lusail,HARD,4,True,2,20,28.6,25.1,0.0,False,87.806,21,89.135
+HAM,Ferrari,2026,22,Lusail,HARD,7,True,2,23,28.8,25.1,0.0,False,88.815,24,88.177
+HAM,Ferrari,2026,22,Lusail,HARD,8,True,2,24,28.7,25.2,0.0,False,88.177,25,87.968
+HAM,Ferrari,2026,22,Lusail,HARD,9,True,2,25,28.8,25.1,0.0,False,87.968,26,87.965
+HAM,Ferrari,2026,22,Lusail,HARD,10,True,2,26,28.6,25.2,0.0,False,87.965,27,88.121
+HAM,Ferrari,2026,22,Lusail,HARD,11,True,2,27,28.6,25.2,0.0,False,88.121,28,88.457
+HAM,Ferrari,2026,22,Lusail,HARD,12,True,2,28,28.9,25.1,0.0,False,88.457,29,88.134
+HAM,Ferrari,2026,22,Lusail,HARD,13,True,2,29,28.5,25.1,0.0,False,88.134,30,87.614
+HAM,Ferrari,2026,22,Lusail,HARD,14,True,2,30,28.5,25.1,0.0,False,87.614,31,88.148
+HAM,Ferrari,2026,22,Lusail,HARD,15,True,2,31,28.7,25.1,0.0,False,88.148,32,87.705
+HAM,Ferrari,2026,22,Lusail,HARD,16,True,2,32,28.6,25.1,0.0,False,87.705,33,87.902
+HAM,Ferrari,2026,22,Lusail,HARD,17,True,2,33,28.6,25.1,0.0,False,87.902,34,87.851
+HAM,Ferrari,2026,22,Lusail,HARD,18,True,2,34,28.5,25.1,0.0,False,87.851,35,87.86
+HAM,Ferrari,2026,22,Lusail,HARD,19,True,2,35,28.6,25.1,0.0,False,87.86,36,88.105
+HAM,Ferrari,2026,22,Lusail,HARD,2,True,3,39,28.5,25.0,0.0,False,86.788,40,87.102
+HAM,Ferrari,2026,22,Lusail,HARD,3,True,3,40,28.4,25.0,0.0,False,87.102,41,86.822
+HAM,Ferrari,2026,22,Lusail,HARD,4,True,3,41,28.5,25.0,0.0,False,86.822,42,86.693
+HAM,Ferrari,2026,22,Lusail,HARD,5,True,3,42,28.3,25.0,0.0,False,86.693,43,86.989
+HAM,Ferrari,2026,22,Lusail,HARD,6,True,3,43,28.3,25.0,0.0,False,86.989,44,86.995
+HAM,Ferrari,2026,22,Lusail,HARD,7,True,3,44,28.5,25.0,0.0,False,86.995,45,87.111
+HAM,Ferrari,2026,22,Lusail,HARD,8,True,3,45,28.4,25.0,0.0,False,87.111,46,87.242
+HAM,Ferrari,2026,22,Lusail,HARD,9,True,3,46,28.5,25.1,0.0,False,87.242,47,87.381
+HAM,Ferrari,2026,22,Lusail,HARD,10,True,3,47,0.0,25.1,0.0,False,87.381,48,87.554
+HAM,Ferrari,2026,22,Lusail,HARD,11,True,3,48,28.3,25.1,0.0,False,87.554,49,87.33
+HAM,Ferrari,2026,22,Lusail,HARD,12,True,3,49,28.4,25.1,0.0,False,87.33,50,87.401
+HAM,Ferrari,2026,22,Lusail,HARD,13,True,3,50,28.3,25.1,0.0,False,87.401,51,87.161
+HAM,Ferrari,2026,22,Lusail,HARD,14,True,3,51,28.2,25.1,0.0,False,87.161,52,87.166
+HAM,Ferrari,2026,22,Lusail,HARD,15,True,3,52,28.4,25.0,0.0,False,87.166,53,87.199
+HAM,Ferrari,2026,22,Lusail,HARD,16,True,3,53,28.4,25.0,0.0,False,87.199,54,87.065
+HAM,Ferrari,2026,22,Lusail,HARD,17,True,3,54,28.3,24.9,0.0,False,87.065,55,87.33
+HAM,Ferrari,2026,22,Lusail,HARD,18,True,3,55,28.3,24.9,0.0,False,87.33,56,87.208
+HAM,Ferrari,2026,22,Lusail,HARD,19,True,3,56,28.1,24.8,0.0,False,87.208,57,87.285
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,2,True,1,2,28.9,25.0,0.0,False,92.107,3,90.913
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,3,True,1,3,29.1,25.0,0.0,False,90.913,4,90.834
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,4,True,1,4,29.3,25.0,0.0,False,90.834,5,91.187
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,5,True,1,5,29.2,25.1,0.0,False,91.187,6,91.365
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,6,True,1,6,29.1,25.1,0.0,False,91.365,7,91.467
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,7,True,1,7,29.0,25.1,0.0,False,91.467,8,91.343
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,8,True,1,8,29.3,25.2,0.0,False,91.343,9,91.252
+CAM,Haas F1 Team,2026,22,Lusail,HARD,2,True,2,12,28.7,25.1,0.0,False,89.424,13,89.456
+CAM,Haas F1 Team,2026,22,Lusail,HARD,3,True,2,13,28.6,25.1,0.0,False,89.456,14,89.447
+CAM,Haas F1 Team,2026,22,Lusail,HARD,4,True,2,14,28.9,25.1,0.0,False,89.447,15,90.146
+CAM,Haas F1 Team,2026,22,Lusail,HARD,5,True,2,15,28.9,25.1,0.0,False,90.146,16,91.062
+CAM,Haas F1 Team,2026,22,Lusail,HARD,6,True,2,16,28.8,25.1,0.0,False,91.062,17,92.368
+CAM,Haas F1 Team,2026,22,Lusail,HARD,7,True,2,17,28.9,25.1,0.0,False,92.368,18,91.264
+CAM,Haas F1 Team,2026,22,Lusail,HARD,8,True,2,18,28.9,25.1,0.0,False,91.264,19,89.813
+CAM,Haas F1 Team,2026,22,Lusail,HARD,9,True,2,19,28.6,25.1,0.0,False,89.813,20,90.35
+CAM,Haas F1 Team,2026,22,Lusail,HARD,10,True,2,20,28.8,25.1,0.0,False,90.35,21,89.871
+CAM,Haas F1 Team,2026,22,Lusail,HARD,11,True,2,21,28.8,25.1,0.0,False,89.871,22,90.308
+CAM,Haas F1 Team,2026,22,Lusail,HARD,12,True,2,22,28.8,25.1,0.0,False,90.308,23,89.805
+CAM,Haas F1 Team,2026,22,Lusail,HARD,13,True,2,23,28.7,25.2,0.0,False,89.805,24,90.361
+CAM,Haas F1 Team,2026,22,Lusail,HARD,14,True,2,24,28.9,25.2,0.0,False,90.361,25,90.209
+CAM,Haas F1 Team,2026,22,Lusail,HARD,15,True,2,25,28.6,25.2,0.0,False,90.209,26,90.092
+CAM,Haas F1 Team,2026,22,Lusail,HARD,16,True,2,26,28.7,25.2,0.0,False,90.092,27,90.18
+CAM,Haas F1 Team,2026,22,Lusail,HARD,17,True,2,27,28.9,25.1,0.0,False,90.18,28,90.339
+CAM,Haas F1 Team,2026,22,Lusail,HARD,18,True,2,28,28.7,25.1,0.0,False,90.339,29,90.244
+CAM,Haas F1 Team,2026,22,Lusail,HARD,19,True,2,29,28.5,25.1,0.0,False,90.244,30,92.596
+CAM,Haas F1 Team,2026,22,Lusail,HARD,20,True,2,30,28.6,25.1,0.0,False,92.596,31,91.218
+CAM,Haas F1 Team,2026,22,Lusail,HARD,21,True,2,31,28.6,25.1,0.0,False,91.218,32,90.097
+CAM,Haas F1 Team,2026,22,Lusail,HARD,22,True,2,32,28.5,25.1,0.0,False,90.097,33,89.826
+CAM,Haas F1 Team,2026,22,Lusail,HARD,23,True,2,33,28.5,25.1,0.0,False,89.826,34,89.724
+CAM,Haas F1 Team,2026,22,Lusail,HARD,24,True,2,34,28.6,25.1,0.0,False,89.724,35,89.801
+CAM,Haas F1 Team,2026,22,Lusail,HARD,25,True,2,35,28.5,25.1,0.0,False,89.801,36,89.716
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,2,True,3,39,28.4,25.0,0.0,False,87.596,40,88.008
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,3,True,3,40,28.5,25.0,0.0,False,88.008,41,88.473
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,4,True,3,41,28.3,25.0,0.0,False,88.473,42,88.861
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,5,True,3,42,28.5,25.0,0.0,False,88.861,43,88.507
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,6,True,3,43,28.5,25.0,0.0,False,88.507,44,88.645
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,7,True,3,44,28.4,25.0,0.0,False,88.645,45,90.229
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,8,True,3,45,28.5,25.1,0.0,False,90.229,46,89.638
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,9,True,3,46,0.0,25.1,0.0,False,89.638,47,90.893
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,10,True,3,47,28.3,25.1,0.0,False,90.893,48,89.721
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,11,True,3,48,28.4,25.1,0.0,False,89.721,49,89.07
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,12,True,3,49,28.3,25.1,0.0,False,89.07,50,89.319
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,13,True,3,50,28.2,25.1,0.0,False,89.319,51,89.079
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,14,True,3,51,28.4,25.0,0.0,False,89.079,52,89.097
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,15,True,3,52,28.4,25.0,0.0,False,89.097,53,89.562
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,16,True,3,53,28.3,24.9,0.0,False,89.562,54,90.641
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,17,True,3,54,28.3,24.9,0.0,False,90.641,55,93.746
+CAM,Haas F1 Team,2026,22,Lusail,MEDIUM,18,True,3,55,28.3,24.7,0.0,False,93.746,56,96.644
+SAI,Williams,2026,22,Lusail,MEDIUM,2,True,1,2,28.9,25.0,0.0,False,92.118,3,91.046
+SAI,Williams,2026,22,Lusail,MEDIUM,3,True,1,3,29.1,25.0,0.0,False,91.046,4,90.887
+SAI,Williams,2026,22,Lusail,MEDIUM,4,True,1,4,29.3,25.0,0.0,False,90.887,5,91.21
+SAI,Williams,2026,22,Lusail,MEDIUM,5,True,1,5,29.2,25.1,0.0,False,91.21,6,91.21
+SAI,Williams,2026,22,Lusail,MEDIUM,6,True,1,6,29.1,25.1,0.0,False,91.21,7,91.292
+SAI,Williams,2026,22,Lusail,MEDIUM,7,True,1,7,29.0,25.1,0.0,False,91.292,8,91.358
+SAI,Williams,2026,22,Lusail,MEDIUM,8,True,1,8,29.3,25.2,0.0,False,91.358,9,91.381
+SAI,Williams,2026,22,Lusail,MEDIUM,9,True,1,9,29.0,25.2,0.0,False,91.381,10,91.299
+SAI,Williams,2026,22,Lusail,HARD,2,True,2,13,28.6,25.1,0.0,False,89.764,14,89.547
+SAI,Williams,2026,22,Lusail,HARD,3,True,2,14,28.9,25.1,0.0,False,89.547,15,90.357
+SAI,Williams,2026,22,Lusail,HARD,4,True,2,15,28.9,25.1,0.0,False,90.357,16,90.998
+SAI,Williams,2026,22,Lusail,HARD,5,True,2,16,28.8,25.1,0.0,False,90.998,17,92.267
+SAI,Williams,2026,22,Lusail,HARD,6,True,2,17,28.9,25.1,0.0,False,92.267,18,89.915
+SAI,Williams,2026,22,Lusail,HARD,7,True,2,18,28.9,25.1,0.0,False,89.915,19,89.654
+SAI,Williams,2026,22,Lusail,HARD,8,True,2,19,28.8,25.1,0.0,False,89.654,20,89.806
+SAI,Williams,2026,22,Lusail,HARD,9,True,2,20,28.8,25.1,0.0,False,89.806,21,90.239
+SAI,Williams,2026,22,Lusail,HARD,10,True,2,21,29.0,25.1,0.0,False,90.239,22,90.134
+SAI,Williams,2026,22,Lusail,HARD,11,True,2,22,28.8,25.1,0.0,False,90.134,23,90.298
+SAI,Williams,2026,22,Lusail,HARD,12,True,2,23,28.8,25.1,0.0,False,90.298,24,89.929
+SAI,Williams,2026,22,Lusail,HARD,13,True,2,24,28.9,25.2,0.0,False,89.929,25,89.918
+SAI,Williams,2026,22,Lusail,HARD,14,True,2,25,28.8,25.1,0.0,False,89.918,26,89.983
+SAI,Williams,2026,22,Lusail,HARD,15,True,2,26,28.7,25.2,0.0,False,89.983,27,89.947
+SAI,Williams,2026,22,Lusail,HARD,16,True,2,27,28.6,25.2,0.0,False,89.947,28,89.871
+SAI,Williams,2026,22,Lusail,HARD,17,True,2,28,28.7,25.1,0.0,False,89.871,29,89.924
+SAI,Williams,2026,22,Lusail,HARD,18,True,2,29,28.5,25.1,0.0,False,89.924,30,89.994
+SAI,Williams,2026,22,Lusail,HARD,2,True,3,33,28.5,25.1,0.0,False,89.256,34,89.735
+SAI,Williams,2026,22,Lusail,HARD,3,True,3,34,28.6,25.1,0.0,False,89.735,35,91.6
+SAI,Williams,2026,22,Lusail,HARD,4,True,3,35,28.5,25.1,0.0,False,91.6,36,90.546
+SAI,Williams,2026,22,Lusail,HARD,5,True,3,36,28.7,25.1,0.0,False,90.546,37,89.712
+SAI,Williams,2026,22,Lusail,HARD,6,True,3,37,28.5,25.0,0.0,False,89.712,38,90.893
+SAI,Williams,2026,22,Lusail,HARD,7,True,3,38,28.3,25.0,0.0,False,90.893,39,90.31
+SAI,Williams,2026,22,Lusail,HARD,8,True,3,39,28.4,25.0,0.0,False,90.31,40,89.041
+SAI,Williams,2026,22,Lusail,HARD,9,True,3,40,28.4,25.0,0.0,False,89.041,41,88.584
+SAI,Williams,2026,22,Lusail,HARD,10,True,3,41,28.3,25.0,0.0,False,88.584,42,88.834
+SAI,Williams,2026,22,Lusail,HARD,11,True,3,42,28.5,25.0,0.0,False,88.834,43,88.745
+SAI,Williams,2026,22,Lusail,HARD,12,True,3,43,28.5,25.0,0.0,False,88.745,44,89.103
+SAI,Williams,2026,22,Lusail,HARD,13,True,3,44,28.4,25.0,0.0,False,89.103,45,88.902
+SAI,Williams,2026,22,Lusail,HARD,14,True,3,45,28.5,25.1,0.0,False,88.902,46,90.488
+SAI,Williams,2026,22,Lusail,HARD,15,True,3,46,0.0,25.1,0.0,False,90.488,47,89.603
+SAI,Williams,2026,22,Lusail,HARD,16,True,3,47,28.3,25.1,0.0,False,89.603,48,92.276
+SAI,Williams,2026,22,Lusail,HARD,17,True,3,48,28.4,25.1,0.0,False,92.276,49,89.215
+SAI,Williams,2026,22,Lusail,HARD,18,True,3,49,28.3,25.1,0.0,False,89.215,50,88.977
+SAI,Williams,2026,22,Lusail,HARD,19,True,3,50,28.2,25.1,0.0,False,88.977,51,88.864
+SAI,Williams,2026,22,Lusail,HARD,20,True,3,51,28.4,25.0,0.0,False,88.864,52,88.865
+SAI,Williams,2026,22,Lusail,HARD,21,True,3,52,28.4,25.0,0.0,False,88.865,53,88.745
+SAI,Williams,2026,22,Lusail,HARD,22,True,3,53,28.3,24.9,0.0,False,88.745,54,88.86
+SAI,Williams,2026,22,Lusail,HARD,23,True,3,54,28.3,24.9,0.0,False,88.86,55,88.79
+SAI,Williams,2026,22,Lusail,HARD,24,True,3,55,28.3,24.7,0.0,False,88.79,56,88.539
+RUS,Mercedes,2026,22,Lusail,MEDIUM,2,True,1,2,28.9,25.0,0.0,False,88.021,3,87.854
+RUS,Mercedes,2026,22,Lusail,MEDIUM,3,True,1,3,29.0,25.0,0.0,False,87.854,4,89.024
+RUS,Mercedes,2026,22,Lusail,MEDIUM,4,True,1,4,29.3,25.0,0.0,False,89.024,5,88.308
+RUS,Mercedes,2026,22,Lusail,MEDIUM,5,True,1,5,29.0,25.1,0.0,False,88.308,6,88.216
+RUS,Mercedes,2026,22,Lusail,MEDIUM,6,True,1,6,29.1,25.1,0.0,False,88.216,7,88.055
+RUS,Mercedes,2026,22,Lusail,MEDIUM,7,True,1,7,28.9,25.1,0.0,False,88.055,8,88.042
+RUS,Mercedes,2026,22,Lusail,MEDIUM,8,True,1,8,29.3,25.2,0.0,False,88.042,9,88.01
+RUS,Mercedes,2026,22,Lusail,MEDIUM,9,True,1,9,29.0,25.2,0.0,False,88.01,10,88.209
+RUS,Mercedes,2026,22,Lusail,HARD,2,True,2,13,28.6,25.1,0.0,False,87.7,14,86.852
+RUS,Mercedes,2026,22,Lusail,HARD,3,True,2,14,28.8,25.1,0.0,False,86.852,15,87.167
+RUS,Mercedes,2026,22,Lusail,HARD,4,True,2,15,28.9,25.1,0.0,False,87.167,16,87.331
+RUS,Mercedes,2026,22,Lusail,HARD,5,True,2,16,28.8,25.1,0.0,False,87.331,17,87.515
+RUS,Mercedes,2026,22,Lusail,HARD,6,True,2,17,28.8,25.1,0.0,False,87.515,18,87.648
+RUS,Mercedes,2026,22,Lusail,HARD,7,True,2,18,28.8,25.2,0.0,False,87.648,19,87.676
+RUS,Mercedes,2026,22,Lusail,HARD,8,True,2,19,28.9,25.1,0.0,False,87.676,20,88.041
+RUS,Mercedes,2026,22,Lusail,HARD,9,True,2,20,28.6,25.1,0.0,False,88.041,21,88.394
+RUS,Mercedes,2026,22,Lusail,HARD,10,True,2,21,28.8,25.1,0.0,False,88.394,22,88.456
+RUS,Mercedes,2026,22,Lusail,HARD,11,True,2,22,28.8,25.1,0.0,False,88.456,23,88.271
+RUS,Mercedes,2026,22,Lusail,HARD,12,True,2,23,28.8,25.1,0.0,False,88.271,24,88.599
+RUS,Mercedes,2026,22,Lusail,HARD,13,True,2,24,28.7,25.2,0.0,False,88.599,25,88.268
+RUS,Mercedes,2026,22,Lusail,HARD,14,True,2,25,28.9,25.2,0.0,False,88.268,26,88.175
+RUS,Mercedes,2026,22,Lusail,HARD,15,True,2,26,28.6,25.2,0.0,False,88.175,27,88.593
+RUS,Mercedes,2026,22,Lusail,HARD,16,True,2,27,28.7,25.2,0.0,False,88.593,28,88.297
+RUS,Mercedes,2026,22,Lusail,HARD,17,True,2,28,28.9,25.1,0.0,False,88.297,29,88.595
+RUS,Mercedes,2026,22,Lusail,HARD,18,True,2,29,28.7,25.1,0.0,False,88.595,30,88.502
+RUS,Mercedes,2026,22,Lusail,HARD,19,True,2,30,28.5,25.1,0.0,False,88.502,31,87.915
+RUS,Mercedes,2026,22,Lusail,HARD,20,True,2,31,28.6,25.1,0.0,False,87.915,32,87.863
+RUS,Mercedes,2026,22,Lusail,HARD,21,True,2,32,28.6,25.1,0.0,False,87.863,33,87.768
+RUS,Mercedes,2026,22,Lusail,HARD,2,True,3,36,28.5,25.1,0.0,False,87.173,37,86.444
+RUS,Mercedes,2026,22,Lusail,HARD,3,True,3,37,28.7,25.1,0.0,False,86.444,38,86.583
+RUS,Mercedes,2026,22,Lusail,HARD,4,True,3,38,28.5,25.0,0.0,False,86.583,39,86.98
+RUS,Mercedes,2026,22,Lusail,HARD,5,True,3,39,28.3,25.0,0.0,False,86.98,40,86.946
+RUS,Mercedes,2026,22,Lusail,HARD,6,True,3,40,28.4,25.0,0.0,False,86.946,41,87.114
+RUS,Mercedes,2026,22,Lusail,HARD,7,True,3,41,28.4,25.0,0.0,False,87.114,42,87.391
+RUS,Mercedes,2026,22,Lusail,HARD,8,True,3,42,28.3,25.0,0.0,False,87.391,43,87.179
+RUS,Mercedes,2026,22,Lusail,HARD,9,True,3,43,28.5,25.0,0.0,False,87.179,44,87.172
+RUS,Mercedes,2026,22,Lusail,HARD,10,True,3,44,28.5,25.0,0.0,False,87.172,45,87.127
+RUS,Mercedes,2026,22,Lusail,HARD,11,True,3,45,28.4,25.0,0.0,False,87.127,46,87.268
+RUS,Mercedes,2026,22,Lusail,HARD,12,True,3,46,28.3,25.1,0.0,False,87.268,47,87.654
+RUS,Mercedes,2026,22,Lusail,HARD,13,True,3,47,0.0,25.1,0.0,False,87.654,48,87.466
+RUS,Mercedes,2026,22,Lusail,HARD,14,True,3,48,28.4,25.1,0.0,False,87.466,49,87.616
+RUS,Mercedes,2026,22,Lusail,HARD,15,True,3,49,28.4,25.1,0.0,False,87.616,50,87.748
+RUS,Mercedes,2026,22,Lusail,HARD,16,True,3,50,28.3,25.1,0.0,False,87.748,51,87.637
+RUS,Mercedes,2026,22,Lusail,HARD,17,True,3,51,28.2,25.1,0.0,False,87.637,52,87.195
+RUS,Mercedes,2026,22,Lusail,HARD,18,True,3,52,28.2,25.1,0.0,False,87.195,53,87.51
+RUS,Mercedes,2026,22,Lusail,HARD,19,True,3,53,28.4,25.0,0.0,False,87.51,54,87.34
+RUS,Mercedes,2026,22,Lusail,HARD,20,True,3,54,28.4,25.0,0.0,False,87.34,55,87.636
+RUS,Mercedes,2026,22,Lusail,HARD,21,True,3,55,28.3,24.9,0.0,False,87.636,56,87.409
+RUS,Mercedes,2026,22,Lusail,HARD,22,True,3,56,28.1,24.8,0.0,False,87.409,57,87.741
+BOT,Cadillac,2026,22,Lusail,MEDIUM,2,True,1,2,28.9,25.0,0.0,False,92.308,3,92.176
+BOT,Cadillac,2026,22,Lusail,MEDIUM,3,True,1,3,29.1,25.0,0.0,False,92.176,4,91.422
+BOT,Cadillac,2026,22,Lusail,MEDIUM,4,True,1,4,29.3,25.0,0.0,False,91.422,5,91.8
+BOT,Cadillac,2026,22,Lusail,MEDIUM,5,True,1,5,29.2,25.1,0.0,False,91.8,6,92.454
+BOT,Cadillac,2026,22,Lusail,MEDIUM,6,True,1,6,29.1,25.1,0.0,False,92.454,7,91.771
+BOT,Cadillac,2026,22,Lusail,MEDIUM,7,True,1,7,29.0,25.1,0.0,False,91.771,8,92.48
+BOT,Cadillac,2026,22,Lusail,HARD,3,True,2,12,28.7,25.1,0.0,False,90.563,13,90.698
+BOT,Cadillac,2026,22,Lusail,HARD,4,True,2,13,28.8,25.1,0.0,False,90.698,14,91.19
+BOT,Cadillac,2026,22,Lusail,HARD,5,True,2,14,28.9,25.1,0.0,False,91.19,15,90.915
+BOT,Cadillac,2026,22,Lusail,HARD,6,True,2,15,28.8,25.1,0.0,False,90.915,16,90.931
+BOT,Cadillac,2026,22,Lusail,HARD,7,True,2,16,28.8,25.1,0.0,False,90.931,17,91.21
+BOT,Cadillac,2026,22,Lusail,HARD,8,True,2,17,28.8,25.2,0.0,False,91.21,18,91.073
+BOT,Cadillac,2026,22,Lusail,HARD,9,True,2,18,28.9,25.1,0.0,False,91.073,19,91.101
+BOT,Cadillac,2026,22,Lusail,HARD,10,True,2,19,28.6,25.1,0.0,False,91.101,20,91.557
+BOT,Cadillac,2026,22,Lusail,HARD,11,True,2,20,28.8,25.1,0.0,False,91.557,21,93.036
+BOT,Cadillac,2026,22,Lusail,HARD,12,True,2,21,28.8,25.1,0.0,False,93.036,22,93.246
+BOT,Cadillac,2026,22,Lusail,HARD,13,True,2,22,28.8,25.1,0.0,False,93.246,23,91.551
+BOT,Cadillac,2026,22,Lusail,HARD,14,True,2,23,28.7,25.2,0.0,False,91.551,24,93.12
+BOT,Cadillac,2026,22,Lusail,HARD,15,True,2,24,28.9,25.2,0.0,False,93.12,25,92.57
+BOT,Cadillac,2026,22,Lusail,HARD,16,True,2,25,28.6,25.2,0.0,False,92.57,26,93.344
+BOT,Cadillac,2026,22,Lusail,HARD,17,True,2,26,28.7,25.2,0.0,False,93.344,27,92.13
+BOT,Cadillac,2026,22,Lusail,HARD,18,True,2,27,28.9,25.1,0.0,False,92.13,28,92.023
+BOT,Cadillac,2026,22,Lusail,HARD,19,True,2,28,28.5,25.1,0.0,False,92.023,29,93.148
+BOT,Cadillac,2026,22,Lusail,HARD,2,True,3,32,28.6,25.1,0.0,False,91.061,33,92.406
+BOT,Cadillac,2026,22,Lusail,HARD,3,True,3,33,28.6,25.1,0.0,False,92.406,34,90.572
+BOT,Cadillac,2026,22,Lusail,HARD,4,True,3,34,28.5,25.1,0.0,False,90.572,35,92.531
+BOT,Cadillac,2026,22,Lusail,HARD,5,True,3,35,28.7,25.1,0.0,False,92.531,36,93.366
+BOT,Cadillac,2026,22,Lusail,HARD,6,True,3,36,28.5,25.1,0.0,False,93.366,37,92.935
+BOT,Cadillac,2026,22,Lusail,HARD,7,True,3,37,28.3,25.0,0.0,False,92.935,38,93.647
+BOT,Cadillac,2026,22,Lusail,HARD,8,True,3,38,28.5,25.0,0.0,False,93.647,39,91.095
+BOT,Cadillac,2026,22,Lusail,HARD,9,True,3,39,28.4,25.0,0.0,False,91.095,40,99.215
+BOT,Cadillac,2026,22,Lusail,HARD,10,True,3,40,28.3,25.0,0.0,False,99.215,41,94.962
+BOT,Cadillac,2026,22,Lusail,HARD,11,True,3,41,28.5,25.0,0.0,False,94.962,42,91.347
+BOT,Cadillac,2026,22,Lusail,HARD,12,True,3,42,28.5,25.0,0.0,False,91.347,43,90.732
+BOT,Cadillac,2026,22,Lusail,HARD,13,True,3,43,28.4,25.0,0.0,False,90.732,44,90.667
+BOT,Cadillac,2026,22,Lusail,HARD,14,True,3,44,28.5,25.1,0.0,False,90.667,45,90.751
+BOT,Cadillac,2026,22,Lusail,HARD,15,True,3,45,0.0,25.1,0.0,False,90.751,46,99.018
+BOT,Cadillac,2026,22,Lusail,HARD,16,True,3,46,28.3,25.1,0.0,False,99.018,47,92.152
+BOT,Cadillac,2026,22,Lusail,HARD,17,True,3,47,28.4,25.1,0.0,False,92.152,48,91.123
+BOT,Cadillac,2026,22,Lusail,HARD,18,True,3,48,28.3,25.1,0.0,False,91.123,49,91.037
+BOT,Cadillac,2026,22,Lusail,HARD,19,True,3,49,28.2,25.1,0.0,False,91.037,50,91.425
+BOT,Cadillac,2026,22,Lusail,HARD,20,True,3,50,28.4,25.0,0.0,False,91.425,51,90.968
+BOT,Cadillac,2026,22,Lusail,HARD,21,True,3,51,28.4,25.0,0.0,False,90.968,52,92.822
+BOT,Cadillac,2026,22,Lusail,HARD,22,True,3,52,28.3,24.9,0.0,False,92.822,53,91.676
+BOT,Cadillac,2026,22,Lusail,HARD,23,True,3,53,28.1,24.8,0.0,False,91.676,54,92.558
+PIA,McLaren,2026,22,Lusail,MEDIUM,2,True,1,2,28.9,25.0,0.0,False,88.938,3,88.645
+PIA,McLaren,2026,22,Lusail,MEDIUM,3,True,1,3,29.0,25.0,0.0,False,88.645,4,88.98
+PIA,McLaren,2026,22,Lusail,MEDIUM,4,True,1,4,29.3,25.0,0.0,False,88.98,5,88.743
+PIA,McLaren,2026,22,Lusail,MEDIUM,5,True,1,5,29.0,25.1,0.0,False,88.743,6,88.741
+PIA,McLaren,2026,22,Lusail,MEDIUM,6,True,1,6,29.1,25.1,0.0,False,88.741,7,88.673
+PIA,McLaren,2026,22,Lusail,MEDIUM,7,True,1,7,28.9,25.1,0.0,False,88.673,8,88.769
+PIA,McLaren,2026,22,Lusail,MEDIUM,8,True,1,8,29.3,25.2,0.0,False,88.769,9,88.933
+PIA,McLaren,2026,22,Lusail,MEDIUM,9,True,1,9,29.0,25.2,0.0,False,88.933,10,88.835
+PIA,McLaren,2026,22,Lusail,HARD,2,True,2,13,28.6,25.1,0.0,False,88.502,14,89.384
+PIA,McLaren,2026,22,Lusail,HARD,3,True,2,14,28.8,25.1,0.0,False,89.384,15,88.234
+PIA,McLaren,2026,22,Lusail,HARD,4,True,2,15,28.9,25.1,0.0,False,88.234,16,87.671
+PIA,McLaren,2026,22,Lusail,HARD,5,True,2,16,28.8,25.1,0.0,False,87.671,17,87.734
+PIA,McLaren,2026,22,Lusail,HARD,6,True,2,17,28.9,25.1,0.0,False,87.734,18,87.769
+PIA,McLaren,2026,22,Lusail,HARD,7,True,2,18,28.8,25.2,0.0,False,87.769,19,87.95
+PIA,McLaren,2026,22,Lusail,HARD,8,True,2,19,28.8,25.1,0.0,False,87.95,20,88.124
+PIA,McLaren,2026,22,Lusail,HARD,9,True,2,20,28.6,25.1,0.0,False,88.124,21,88.13
+PIA,McLaren,2026,22,Lusail,HARD,10,True,2,21,29.0,25.1,0.0,False,88.13,22,88.2
+PIA,McLaren,2026,22,Lusail,HARD,11,True,2,22,28.8,25.1,0.0,False,88.2,23,88.582
+PIA,McLaren,2026,22,Lusail,HARD,12,True,2,23,28.8,25.1,0.0,False,88.582,24,88.398
+PIA,McLaren,2026,22,Lusail,HARD,13,True,2,24,28.7,25.2,0.0,False,88.398,25,88.954
+PIA,McLaren,2026,22,Lusail,HARD,14,True,2,25,28.9,25.2,0.0,False,88.954,26,88.462
+PIA,McLaren,2026,22,Lusail,HARD,15,True,2,26,28.6,25.2,0.0,False,88.462,27,87.893
+PIA,McLaren,2026,22,Lusail,HARD,16,True,2,27,28.7,25.2,0.0,False,87.893,28,88.023
+PIA,McLaren,2026,22,Lusail,HARD,17,True,2,28,28.9,25.1,0.0,False,88.023,29,88.246
+PIA,McLaren,2026,22,Lusail,HARD,18,True,2,29,28.7,25.1,0.0,False,88.246,30,87.69
+PIA,McLaren,2026,22,Lusail,HARD,19,True,2,30,28.5,25.1,0.0,False,87.69,31,87.981
+PIA,McLaren,2026,22,Lusail,HARD,20,True,2,31,28.6,25.1,0.0,False,87.981,32,87.813
+PIA,McLaren,2026,22,Lusail,MEDIUM,2,True,3,35,28.5,25.1,0.0,False,86.533,36,86.552
+PIA,McLaren,2026,22,Lusail,MEDIUM,3,True,3,36,28.5,25.1,0.0,False,86.552,37,86.965
+PIA,McLaren,2026,22,Lusail,MEDIUM,4,True,3,37,28.7,25.1,0.0,False,86.965,38,86.984
+PIA,McLaren,2026,22,Lusail,MEDIUM,5,True,3,38,28.5,25.0,0.0,False,86.984,39,86.88
+PIA,McLaren,2026,22,Lusail,MEDIUM,6,True,3,39,28.3,25.0,0.0,False,86.88,40,86.895
+PIA,McLaren,2026,22,Lusail,MEDIUM,7,True,3,40,28.4,25.0,0.0,False,86.895,41,87.061
+PIA,McLaren,2026,22,Lusail,MEDIUM,8,True,3,41,28.4,25.0,0.0,False,87.061,42,87.662
+PIA,McLaren,2026,22,Lusail,MEDIUM,9,True,3,42,28.3,25.0,0.0,False,87.662,43,87.435
+PIA,McLaren,2026,22,Lusail,MEDIUM,10,True,3,43,28.5,25.0,0.0,False,87.435,44,87.374
+PIA,McLaren,2026,22,Lusail,MEDIUM,11,True,3,44,28.5,25.0,0.0,False,87.374,45,87.289
+PIA,McLaren,2026,22,Lusail,MEDIUM,12,True,3,45,28.4,25.0,0.0,False,87.289,46,87.476
+PIA,McLaren,2026,22,Lusail,MEDIUM,13,True,3,46,28.5,25.1,0.0,False,87.476,47,87.56
+PIA,McLaren,2026,22,Lusail,MEDIUM,14,True,3,47,0.0,25.1,0.0,False,87.56,48,87.593
+PIA,McLaren,2026,22,Lusail,MEDIUM,15,True,3,48,28.4,25.1,0.0,False,87.593,49,87.415
+PIA,McLaren,2026,22,Lusail,MEDIUM,16,True,3,49,28.4,25.1,0.0,False,87.415,50,87.337
+PIA,McLaren,2026,22,Lusail,MEDIUM,17,True,3,50,28.3,25.1,0.0,False,87.337,51,87.186
+PIA,McLaren,2026,22,Lusail,MEDIUM,18,True,3,51,28.2,25.1,0.0,False,87.186,52,86.944
+PIA,McLaren,2026,22,Lusail,MEDIUM,19,True,3,52,28.2,25.1,0.0,False,86.944,53,86.978
+PIA,McLaren,2026,22,Lusail,MEDIUM,20,True,3,53,28.4,25.0,0.0,False,86.978,54,86.865
+PIA,McLaren,2026,22,Lusail,MEDIUM,21,True,3,54,28.4,25.0,0.0,False,86.865,55,86.783
+PIA,McLaren,2026,22,Lusail,MEDIUM,22,True,3,55,28.3,24.9,0.0,False,86.783,56,87.204
+PIA,McLaren,2026,22,Lusail,MEDIUM,23,True,3,56,28.1,24.8,0.0,False,87.204,57,87.482
+BEA,Haas F1 Team,2026,22,Lusail,MEDIUM,2,True,1,2,28.9,25.0,0.0,False,90.687,3,90.208
+BEA,Haas F1 Team,2026,22,Lusail,MEDIUM,3,True,1,3,29.1,25.0,0.0,False,90.208,4,90.15
+BEA,Haas F1 Team,2026,22,Lusail,MEDIUM,4,True,1,4,29.3,25.0,0.0,False,90.15,5,90.062
+BEA,Haas F1 Team,2026,22,Lusail,MEDIUM,5,True,1,5,29.2,25.1,0.0,False,90.062,6,90.455
+BEA,Haas F1 Team,2026,22,Lusail,MEDIUM,6,True,1,6,29.1,25.1,0.0,False,90.455,7,90.267
+BEA,Haas F1 Team,2026,22,Lusail,MEDIUM,7,True,1,7,29.0,25.1,0.0,False,90.267,8,90.369
+BEA,Haas F1 Team,2026,22,Lusail,MEDIUM,8,True,1,8,29.3,25.2,0.0,False,90.369,9,90.327
+BEA,Haas F1 Team,2026,22,Lusail,MEDIUM,9,True,1,9,29.0,25.2,0.0,False,90.327,10,90.323
+BEA,Haas F1 Team,2026,22,Lusail,MEDIUM,2,True,2,15,28.9,25.1,0.0,False,88.588,16,89.282
+BEA,Haas F1 Team,2026,22,Lusail,MEDIUM,3,True,2,16,28.8,25.1,0.0,False,89.282,17,89.055
+BEA,Haas F1 Team,2026,22,Lusail,MEDIUM,4,True,2,17,28.9,25.1,0.0,False,89.055,18,89.38
+BEA,Haas F1 Team,2026,22,Lusail,MEDIUM,5,True,2,18,28.9,25.1,0.0,False,89.38,19,89.792
+BEA,Haas F1 Team,2026,22,Lusail,MEDIUM,6,True,2,19,28.8,25.1,0.0,False,89.792,20,89.907
+BEA,Haas F1 Team,2026,22,Lusail,MEDIUM,7,True,2,20,28.8,25.1,0.0,False,89.907,21,89.737
+BEA,Haas F1 Team,2026,22,Lusail,MEDIUM,10,True,2,23,28.8,25.1,0.0,False,90.105,24,90.718
+BEA,Haas F1 Team,2026,22,Lusail,MEDIUM,11,True,2,24,28.9,25.2,0.0,False,90.718,25,89.81
+BEA,Haas F1 Team,2026,22,Lusail,MEDIUM,12,True,2,25,28.8,25.1,0.0,False,89.81,26,89.576
+BEA,Haas F1 Team,2026,22,Lusail,MEDIUM,13,True,2,26,28.7,25.2,0.0,False,89.576,27,89.423
+BEA,Haas F1 Team,2026,22,Lusail,MEDIUM,14,True,2,27,28.6,25.2,0.0,False,89.423,28,89.486
+BEA,Haas F1 Team,2026,22,Lusail,MEDIUM,15,True,2,28,28.7,25.1,0.0,False,89.486,29,89.456
+BEA,Haas F1 Team,2026,22,Lusail,MEDIUM,16,True,2,29,28.5,25.1,0.0,False,89.456,30,89.768
+BEA,Haas F1 Team,2026,22,Lusail,HARD,2,True,3,33,28.5,25.1,0.0,False,87.744,34,88.135
+BEA,Haas F1 Team,2026,22,Lusail,HARD,3,True,3,34,28.6,25.1,0.0,False,88.135,35,87.957
+BEA,Haas F1 Team,2026,22,Lusail,HARD,4,True,3,35,28.5,25.1,0.0,False,87.957,36,88.381
+BEA,Haas F1 Team,2026,22,Lusail,HARD,5,True,3,36,28.7,25.1,0.0,False,88.381,37,88.541
+BEA,Haas F1 Team,2026,22,Lusail,HARD,6,True,3,37,28.5,25.1,0.0,False,88.541,38,88.802
+BEA,Haas F1 Team,2026,22,Lusail,HARD,7,True,3,38,28.3,25.0,0.0,False,88.802,39,88.412
+BEA,Haas F1 Team,2026,22,Lusail,HARD,8,True,3,39,28.5,25.0,0.0,False,88.412,40,88.282
+BEA,Haas F1 Team,2026,22,Lusail,HARD,9,True,3,40,28.4,25.0,0.0,False,88.282,41,88.281
+BEA,Haas F1 Team,2026,22,Lusail,HARD,10,True,3,41,28.5,25.0,0.0,False,88.281,42,88.364
+BEA,Haas F1 Team,2026,22,Lusail,HARD,11,True,3,42,28.5,25.0,0.0,False,88.364,43,89.669
+BEA,Haas F1 Team,2026,22,Lusail,HARD,12,True,3,43,28.3,25.0,0.0,False,89.669,44,88.788
+BEA,Haas F1 Team,2026,22,Lusail,HARD,13,True,3,44,28.4,25.0,0.0,False,88.788,45,88.611
+BEA,Haas F1 Team,2026,22,Lusail,HARD,14,True,3,45,28.3,25.1,0.0,False,88.611,46,88.546
+BEA,Haas F1 Team,2026,22,Lusail,HARD,15,True,3,46,0.0,25.1,0.0,False,88.546,47,88.504
+BEA,Haas F1 Team,2026,22,Lusail,HARD,16,True,3,47,28.4,25.1,0.0,False,88.504,48,88.308
+BEA,Haas F1 Team,2026,22,Lusail,HARD,17,True,3,48,28.4,25.1,0.0,False,88.308,49,88.156
+BEA,Haas F1 Team,2026,22,Lusail,HARD,18,True,3,49,28.3,25.1,0.0,False,88.156,50,88.412
+BEA,Haas F1 Team,2026,22,Lusail,HARD,19,True,3,50,28.2,25.1,0.0,False,88.412,51,88.383
+BEA,Haas F1 Team,2026,22,Lusail,HARD,20,True,3,51,28.2,25.1,0.0,False,88.383,52,88.367
+BEA,Haas F1 Team,2026,22,Lusail,HARD,21,True,3,52,28.4,25.0,0.0,False,88.367,53,88.292
+BEA,Haas F1 Team,2026,22,Lusail,HARD,22,True,3,53,28.4,25.0,0.0,False,88.292,54,88.185
+BEA,Haas F1 Team,2026,22,Lusail,HARD,23,True,3,54,28.3,24.9,0.0,False,88.185,55,88.204
+BEA,Haas F1 Team,2026,22,Lusail,HARD,24,True,3,55,28.1,24.8,0.0,False,88.204,56,87.991
